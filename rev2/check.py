@@ -11,6 +11,13 @@ def check():
         assert loaded.isValid() and abs(loaded.Volume()-expected.Volume())<max(.001,expected.Volume()*1e-6)
         assert (loaded.Center()-desk(expected).Center()).Length<.001
     print('STEP round trip',len(archive),'valid solids, matching volumes and centroids',flush=True)
+    # Check an actual annular seat around each daughterboard hole.
+    for dx in (-7,7):
+        for dy in (-6.25,6.25):
+            x,y=PORT_X+dx,DB_Y+dy
+            ring=cyl(x,y,1.6,DB_Z-.3,DB_Z).cut(cyl(x,y,1.10,DB_Z-1,DB_Z+1))
+            assert ring.cut(parts_in['02_BOTTOM']).Volume()<1e-6
+    print('4 complete C3 seats, annuli D2.2 to D3.2')
     parts_in['C3']=udb_reference(PORT_X,DB_Y,DB_Z)
     parts_in['PCB']=pcb_reference().translate((0,0,PZ))
     parts_in['caps']=cq.Compound.makeCompound([block(w*19.05-.65,18.4,-2,12,.75,x,y)

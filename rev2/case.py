@@ -117,7 +117,7 @@ def base_shell():
             b=b.cut(cyl(x,y,1.025,-17.6-h-3.4,-15))
     # C3 pocket, open connector tunnel and JST cable lead-in.
     b=b.cut(block(19.2,17.6,DB_Z,0,2,PORT_X,DB_Y))
-    b=b.cut(cross(17,7.6,DB_Y+5,62,2.6,PORT_X,PORT_Z))
+    b=b.cut(cross(17,7.6,DB_Y+8.15,62,2.6,PORT_X,PORT_Z))
     b=b.cut(block(11,16,DB_Z,-12,1.5,PORT_X,34))
     b=b.cut(*[cyl(PORT_X+dx,DB_Y+dy,.8,DB_Z-4,0)
               for dx in (-7,7) for dy in (-6.25,6.25)])
