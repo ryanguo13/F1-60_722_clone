@@ -2,7 +2,8 @@
 from itertools import combinations
 from housing import *
 from route import route
-from plate import KEYS, pcb_reference, _drills, _STAB_SPECS
+from plate import pcb_reference, _drills
+from design import _STAB_SPECS
 
 def check():
     parts_in=parts()
@@ -15,7 +16,7 @@ def check():
         z=bearing(y)
         length=8 if y<0 else 16
         assert abs(z+length-SEAT-3.3)<1e-6 and SEAT+DEPTH-z-length>1.69
-        for dx in ((-.8,0,.8) if x else (0,)):
+        for dx in ((-SLOT_EXTRA/2,0,SLOT_EXTRA/2) if x else (0,)):
             probe=cyl(x+dx,y,3,-50,z).fuse(cyl(x+dx,y,1.5,z,SEAT))
             assert bottom.intersect(probe).Volume()<1e-6
         gap=parts_in[f'06_FOOT_{i+1}'].distance(cyl(x,y,3,z-2.4,z))

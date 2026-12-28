@@ -14,7 +14,8 @@ sys.path.insert(0,str(HERE.parent/'rev2'))
 import case as metal
 from case import block, cyl, cross, local, desk, round_edges, O, COS, SIN, ANGLE
 from case import W, PZ, SEAT, PORT_X, PORT_Z, DB_Z, DB_Y
-from plate import make_plate
+from plate import KEYS, _rectangle, MX, MX_R, H, T, R, SLOT_W, SLOT_H, SLOT_R, SLOT_SHIFT
+from plate import W as PLATE_W
 from coupons import mesh,verify_dxf
 
 D=125.6
@@ -26,12 +27,24 @@ YS=(-55.45,55.45)
 SCREWS=[(x,y) for y in YS for x in XS]
 PILOT=3.6
 DEPTH=5
-STRIP_Y=49.4
+STRIP_Y=49.3
+STRIP_W=1.5
 BAR_Z=-27.6   # 2.13 mm between port and trim slot
 FOOT=[(x,(y-BASE*SIN)/COS) for x,y in SCREWS]
 
+# CHERRY MX Series p. 10-4. Multiple spacings exist on the same PCB.
+# Keep R2 archive reproducible while using 4.50" spacing on the 7u here.
+_STAB_SPECS = [
+    (cx + side * (57.15 if w == 7 else 11.938), cy, 1 if w == 7 else -1)
+    for cx, cy, w in KEYS if w >= 2 for side in (-1, 1)
+]
+SLOTS = [(x, y + sign * SLOT_SHIFT) for x, y, sign in _STAB_SPECS]
+
 def plate_p1():
-    plate=make_plate()
+    mx,stab=_rectangle(MX,MX,MX_R),_rectangle(SLOT_W,SLOT_H,SLOT_R)
+    holes=[mx.translate((x,y,0)) for x,y,_ in KEYS]
+    holes.extend(stab.translate((x,y,0)) for x,y in SLOTS)
+    plate=cq.Solid.extrudeLinear(_rectangle(PLATE_W,H,R),holes,(0,0,-T))
     tools=[block(18,8,-3,1,.85,x,math.copysign(47.55+4,y)) for x,y in SCREWS]
     return plate.cut(*tools).clean()
 

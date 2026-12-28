@@ -26,6 +26,10 @@ def run():
     assert p.isValid() and len(p.Solids())==1
     verify_dxf(p,root/'TEST_backspace.dxf',4)
     mesh(p,root/'TEST_backspace.stl')
+    space=plate_p1().intersect(block(142.875,21.7,-2,1,0,0,-39.55))
+    assert space.isValid() and len(space.Solids())==1
+    verify_dxf(space,root/'TEST_space_7u.dxf',3)
+    mesh(space,root/'TEST_space_7u.stl')
     mesh(plate_p1(),root/'OPTION_full_plate.stl')
 
 if __name__=='__main__':

@@ -1,6 +1,12 @@
 # F1-60 722 · MX WKL
 
-**当前版本 R2.1**　[工程图 PDF](rev2/out/F1-60_R2_A3.pdf) · [Fusion 归档](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配 STEP](rev2/out/assembly.step) · [定位板 DXF](rev2/out/plate.dxf) · [爆炸图](rev2/out/exploded.png)
+**嘉立创打印试装版 P1.2**　[打印拆件](jlc/out/01_print/) · [专用定位板](jlc/out/02_plate/) · [局部试件](jlc/out/04_trial/) · [Fusion](jlc/out/F1-60_JLC_P1.f3d)
+
+**请停用旧版 7u 定位板和空格试片。** R2.1 和 P1.1 使用了主板上另一组 133.35 mm 孔，与本次核验的 114.30 mm 柱距 7u 键帽不兼容。P1.2 已修正打印版。金属版原文件保留，不能直接换用打印版定位板。请先试切，勿混用两版图纸与五金。
+
+## 金属版 R2.1 历史归档
+
+[工程图 PDF](rev2/out/F1-60_R2_A3.pdf) · [Fusion 归档](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配 STEP](rev2/out/assembly.step) · [爆炸图](rev2/out/exploded.png)
 
 按 [GEONWORKS 的 EC 设计直播](https://www.youtube.com/watch?v=9K9gfXPvzw8&t=3879s) 与后续原型还原外形，内胆采用 MX、7u WKL 和 waffling60-DB。图中键帽和轴体用于展示。**尚未实体试装**，建议先看 [备料、试切与复建说明](rev2/README.md) 和 [1∶1 小样](rev2/out/coupons/)。
 
