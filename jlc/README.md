@@ -18,7 +18,8 @@
 | --- | --- | --- |
 | [键帽](qa/keycaps/README.md) | 12 种社区 STEP 实体覆盖 59 键，回读 67 个插座。0、2、4 行程共 177 组对框测距，最小 0.974。连续行程保守下界 0.907，1,711 对帽间下界 0.943 | 实测实际套件的柱距、插深、翘曲及钢丝回弹。键帽几何未经原厂认证 |
 | [四角与 7u](qa/keycaps/corner.csv) | 窗口左右各让 0.25。指定缩差、偏心和转角叠加工况从四角相撞改善至最少余 0.215 | 把内胆居中。强制 7u 触底扭转 ±1° 仍会擦前框，实测两端偏按 |
-| [轴孔、PCB、装入路径](qa/path/README.md) | 311 处探针和 295 个轴脚实体未穿入裸板材料。两个电路板分别可沿法向落入。参考轴肩比设计低 0.27，轴肩贴板时直角下壳与 A 孔仍重叠 0.086 mm³ | **整板待定**。用[三孔对比片](qa/path/TEST_MX_ABC.dxf)确认实际轴和工艺，不能仅据社区模型改全板 |
+| [轴孔、PCB、装入路径](qa/path/README.md) | 311 处探针和 295 个轴脚实体未穿入裸板材料。两个电路板分别可沿法向落入。原社区基线轴肩低 0.27 且为锐角 R0，是旧干涉原因；两款 `5.00 mm` 权威轴体（`koktoh`、`kiswitch`）在当前 `14.00 R0.30` 上刚体转角干涉均为 **`0.000000 mm³`** | 用升级版[三孔工艺试片](qa/path/TEST_MX_ABC.dxf)对比 A（`R0.30` 激光）/ B（Dalco `R0.50` CNC）/ C（`R0.50`+狗骨 CNC）并确认实物手感 |
+| [全装配数字验证](qa/assembly/README.md) | 18 结构件 + 406 主板 + 9 C3 + 线束 + 59 键帽 + 59 权威轴 + 4 套 PCB-mount 卫星轴（`3×2u + 1×7u`，含 0/2/4 mm 行程）共 9 项核验与 4 项故障注入全通过，本地导出 `1011` 实体全装配 STEP；见[模型选型与 Dalco 对比](qa/assembly/MODEL_AUDIT.md) | 实测 `7.00 mm` 卫星轴槽侧隙、退格下方 screw-in 螺钉高度（`koktoh` 突出 `2.067 mm`，对 C3 名义余 `0.665 mm`、对底壳余 `0.615 mm`） |
 | [机械装配和公差](qa/fit/README.md) | 基础检查 27 组、735 次求交无重叠。M3 缩差与短槽叠加后仅余 0.095。退格紧固件高 1.80 时至 C3 余 0.859 | Ø4 细杆装 C3。M2 孔距偏 0.30 可失配，先验四孔。试低包胶 USB 线和实际线束 |
 | [生产审查](qa/dfm/README.md) | 18 份源文件校验，9 个封闭 STL。3 处后壁名义值 2.05、2.13、2.15。底壳厚区可容 Ø14.25 球 | 壳件按 MJF PA12 核价，确认清粉、嵌件和翘曲。定位板厚 1.50，用 DXF 切板 |
 | [实物首件记录](TRIAL.md) | 尚无实测值 | 任一键卡滞、轴肩不贴、孔错位、夹线或需强行合壳时，暂停加工并复查 |
@@ -53,6 +54,7 @@ work/cad/Scripts/python.exe jlc/qa/path/verify.py
 work/cad/Scripts/python.exe jlc/qa/path/corners.py
 work/cad/Scripts/python.exe jlc/qa/fit/audit.py
 work/cad/Scripts/python.exe jlc/qa/dfm/audit.py
+work/cad/Scripts/python.exe -u jlc/qa/assembly/verify.py
 ~~~
 
 脚本中有预期失败对照，成功退出表示复现了报告中的现象。若改动参数，先依次运行 design.py、housing.py、test_parts.py 更新零件，再复跑。sheets.py、insert_drawing.py、trial_drawing.py 使用 Windows 微软雅黑、ReportLab 和 Poppler。Fusion 归档通过本机运行中的 Fusion MCP 与 fusion_import.py 另行更新。render.py 从机械件及键帽 STEP 取网格，使用 Blender 离线渲染。渲染颜色和材质为示意。

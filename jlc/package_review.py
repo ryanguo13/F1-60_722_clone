@@ -33,8 +33,24 @@ def check():
     assert digest(OUT/'assembly.step')==fit['inputs']['sha256']['jlc/out/assembly.step']
     assert fit['locks']['P11']['at_end']<0<fit['locks']['P12_short_slot']['at_end']
     assert path['holes']['total']==311 and not any(path['approach_aabb_hits'].values())
+    # Coupon order: A=14.00 R0.30 (laser), B=14.00 R0.50 (Dalco CNC), C=14.00 R0.50 + dogbone R0.50
     a,b,c=path['community_switch_screen']['trial_clash_mm3']
-    assert a>b>1.e-5>c
+    assert b>a>1.e-5>c
+    auth_sw=path['authoritative_switches']['switches']
+    for sw_id in ('sw_koktoh_silent_alpaca','sw_kiswitch_mx_pcb'):
+        assert auth_sw[sw_id]['cutouts']['P1.2_actual_R0.30']['rigid_corner_or_body_mm3']<1.e-5,sw_id
+    asm=json.loads((QA/'assembly/results.json').read_text(encoding='utf-8'))
+    assert digest(OUT/'assembly.step')==asm['input_sha256']['jlc/out/assembly.step']
+    for req_name in ('MODEL_AUDIT.md','sources.json','dalco_summary.json','README.md'):
+        assert (QA/'assembly'/req_name).is_file(),req_name
+    with (QA/'assembly/switches.csv').open(encoding='utf-8',newline='') as f:
+        sw_rows=list(csv.DictReader(f))
+    assert len(sw_rows)==59 and all(float(r['plate_rigid_clash_mm3'])<1.e-5 for r in sw_rows)
+    with (QA/'assembly/stabilizers.csv').open(encoding='utf-8',newline='') as f:
+        st_rows=list(csv.DictReader(f))
+    assert len(st_rows)==8
+    neg=asm['checks']['9_negative_controls']
+    assert len(neg)==4 and all(v['triggered_as_expected'] for v in neg.values())
     travel=records('travel.csv',59)
     assert len(set(r['key'] for r in travel))==59
     assert min(float(r['sweep_lower']) for r in travel)>.90

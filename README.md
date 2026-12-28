@@ -6,7 +6,7 @@
 
 [打印版监控与验收表](jlc/README.md) · [59 键校核 STEP 压缩包](jlc/qa/keycaps/P1_2_with_caps.zip) · [三页装配图](jlc/out/03_drawings/P1_assembly_A3.pdf) · [试制单](jlc/TRIAL.md)
 
-**只建议先做小样。** 开源轴体与整板轴孔的刚体模型存在干涉，需要用实际轴和板材试切。当前上盖开窗 287.25，试制前请核对文件版本。
+**只建议先做小样。** 两款 `5.00 mm` 权威 MX 轴体与 3 套独立 PCB 安装式卫星轴（2u / 7u）已通过 P1.2 当前整板零刚体干涉核验，见[全装配验证](jlc/qa/assembly/README.md)与[模型选型及 Dalco 对比](jlc/qa/assembly/MODEL_AUDIT.md)；仍需以实际轴体、卫星轴和板材试切确认公差与手感。当前上盖开窗 287.25，试制前请核对文件版本。
 
 ![打印版，按校核用的 59 颗实际 STEP 键帽渲染](jlc/out/preview.png)
 
