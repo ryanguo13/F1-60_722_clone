@@ -1,0 +1,9 @@
+model,key,size_u,pitch_err_mm,peg_max_err_mm,plate_housing_mm3,plate_wire_mm3,plate_min_x_clr_mm,wire_to_plate_bot_mm,pcb_comp_mm3,switch_mm3,cap_0_mm3,cap_2_mm3,cap_4_mm3,c3_min_gap_mm,tray_min_gap_mm,jst_min_gap_mm
+koktoh_screw_in,Backspace,2u,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.0,0.6648,0.615,2.1
+koktoh_screw_in,Enter,2u,0.0,0.0123,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.0,30.3959,3.8032,18.4146
+koktoh_screw_in,LShift,2u,0.0,0.0002,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.0,217.2425,3.36,39.8472
+koktoh_screw_in,Space,7u,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.0,81.967,0.615,54.6029
+kiswitch,Backspace,2u,0.004,0.1588,0.0,0.0,0.1,1.162,0.0,0.0,0.0,0.0,9e-05,1.468,1.875,1.8
+kiswitch,Enter,2u,0.004,0.1642,0.0,0.0,0.1,1.162,0.0,0.0,0.0,0.0,9e-05,31.5814,3.5044,19.5915
+kiswitch,LShift,2u,0.004,0.1588,0.0,0.0,0.1,1.162,0.0,0.0,0.0,0.0,9e-05,217.5376,4.1672,40.6768
+kiswitch,Space,7u,-0.005,0.1588,0.0,0.0,0.1,0.9668,0.0,0.384585,0.0,0.0,0.044982,82.1397,1.875,54.8745
