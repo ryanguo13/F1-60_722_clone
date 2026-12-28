@@ -1,4 +1,5 @@
 {
+  "assembly_step_sha256": "f124b4b92e324b886bc606e9c4e24fe4cba3b9d1d07a8cfec62a165357cfdb10",
   "holes": {
     "total": 311,
     "max_error": 0.0123111,
@@ -10,11 +11,18 @@
   },
   "community_switch_screen": {
     "source": "https://raw.githubusercontent.com/ConstantinoSchillebeeckx/cherry-mx-switch/faa0924ff4f1477f390a99956e143c1a055426a5/switch.step",
+    "commit": "faa0924ff4f1477f390a99956e143c1a055426a5",
+    "license": "MIT",
+    "sha256": "700ee38946c61af4b575afbdbbf3c6b964d19fd1ed14da898c40971494e90d31",
     "pins_overlap_mm3": 0.0,
     "flange_offset": 0.27000000000001734,
     "plate_overlap_mm3": [
       6.709882877797546,
       0.0861721157292713
+    ],
+    "dalco_actual_overlap_raw_aligned_mm3": [
+      6.897707,
+      0.269583
     ],
     "upper_overlap_0_2_4_mm3": {
       "R1_1u_plus": [
@@ -78,24 +86,1150 @@
         0.0
       ]
     },
+    "trial_labels": [
+      "A_14.00_R0.30_laser",
+      "B_14.00_R0.50_dalco_cnc",
+      "C_14.00_R0.50_dogbone_R0.50"
+    ],
     "trial_width_radius": [
       [
         14.0,
         0.3
       ],
       [
-        14.04,
-        0.3
+        14.0,
+        0.5
       ],
       [
-        14.04,
-        0.08
+        14.0,
+        0.5
       ]
+    ],
+    "trial_dogbone_r": [
+      0.0,
+      0.0,
+      0.5
     ],
     "trial_clash_mm3": [
       0.08617211572930461,
-      0.04468417157344412,
+      0.269582661118843,
       0.0
     ]
+  },
+  "authoritative_switches": {
+    "coordinate_frame": "PCB-local: Z=0 at PCB top, plate Z=[3.50, 5.00] mm (1.50 mm thick)",
+    "coupon": {
+      "dimensions_mm": [
+        60.0,
+        22.0,
+        1.5
+      ],
+      "notch": "left semicircle R1.50 at (-30, 0)",
+      "dxf_file": "TEST_MX_ABC.dxf",
+      "dxf_closed_loops": 4,
+      "labels": [
+        "A_14.00_R0.30_laser",
+        "B_14.00_R0.50_dalco_cnc",
+        "C_14.00_R0.50_dogbone_R0.50"
+      ],
+      "cutouts": [
+        {
+          "label": "A_14.00_R0.30_laser",
+          "x_mm": -19.05,
+          "width_mm": 14.0,
+          "corner_r_mm": 0.3,
+          "dogbone_r_mm": 0.0
+        },
+        {
+          "label": "B_14.00_R0.50_dalco_cnc",
+          "x_mm": 0.0,
+          "width_mm": 14.0,
+          "corner_r_mm": 0.5,
+          "dogbone_r_mm": 0.0
+        },
+        {
+          "label": "C_14.00_R0.50_dogbone_R0.50",
+          "x_mm": 19.05,
+          "width_mm": 14.0,
+          "corner_r_mm": 0.5,
+          "dogbone_r_mm": 0.5
+        }
+      ],
+      "dogbone_sharp_corner_probe_overlap_mm3": 0.0
+    },
+    "dalco_reference_plate": {
+      "path": "ref/dalco/PLATE_ANSI_V2.step",
+      "exists": true,
+      "sha256": "b3848eba017e8f5501c8392d83d216eb067e110eb7757e01d8cb2a1b0a2ad347",
+      "cutout_center_mm": [
+        214.6442,
+        71.811
+      ],
+      "nominal_cutout": "14.00 x 14.00 R0.50"
+    },
+    "switches": {
+      "sw_koktoh_silent_alpaca": {
+        "provenance": {
+          "url": "https://raw.githubusercontent.com/koktoh/keyswitch_model/2b6bcfac0032f1547e27b18b9a897e065e544b37/mx/silent_alpaca/step/silent_alpaca.step",
+          "commit": "2b6bcfac0032f1547e27b18b9a897e065e544b37",
+          "license": "CC-BY-NC-SA-4.0",
+          "sha256": "fe101fa1f8a1c467dc5b3a22c5363f0c6d976acb25a55f66ab588f38ff6d6601",
+          "local_path": "work/models/switches/koktoh_silent_alpaca.step"
+        },
+        "solid_count": 8,
+        "normalization": [
+          "translate_z(-0.0000)"
+        ],
+        "flange_datum_z_mm": 5.0,
+        "flange_error_vs_5p00_mm": 0.0,
+        "test_key_xy_mm": [
+          -133.35,
+          38.1
+        ],
+        "pins_max_center_err_mm": 0.05,
+        "pins_overlap_bare_pcb_mm3": 0.0,
+        "stem_top_z_above_pcb_mm": 15.1,
+        "cutouts": {
+          "P1.2_actual_R0.30": {
+            "total_mm3": 0.132989,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.132989,
+            "by_category_mm3": {
+              "elastic_retention_rib": 0.059996,
+              "elastic_snap_clip": 0.072993
+            },
+            "n_solids": 6,
+            "overlaps": [
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": -7.0655,
+                "ymax": -7.0,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": 7.0,
+                "ymax": 7.0655,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              }
+            ]
+          },
+          "Dalco_actual_R0.50": {
+            "total_mm3": 0.133202,
+            "rigid_corner_or_body_mm3": 0.000213,
+            "elastic_total_mm3": 0.132989,
+            "by_category_mm3": {
+              "elastic_retention_rib": 0.059996,
+              "elastic_snap_clip": 0.072993,
+              "rigid_corner_or_body": 0.000213
+            },
+            "n_solids": 14,
+            "overlaps": [
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.030044,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": 6.9999,
+                "ymax": 7.0655,
+                "zmin": 4.5246,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029952,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": -7.0655,
+                "ymax": -7.0001,
+                "zmin": 4.5254,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018256,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": 6.9999,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018256,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": 6.9999,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.01824,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": -7.2243,
+                "ymax": -7.0001,
+                "zmin": 3.5,
+                "zmax": 3.7074
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.01824,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": -7.2243,
+                "ymax": -7.0001,
+                "zmin": 3.5,
+                "zmax": 3.7074
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 4.2e-05,
+                "xmin": -3.75,
+                "xmax": -3.15,
+                "ymin": 6.9999,
+                "ymax": 7.0,
+                "zmin": 3.5999,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 4.2e-05,
+                "xmin": 3.15,
+                "xmax": 3.75,
+                "ymin": 6.9999,
+                "ymax": 7.0,
+                "zmin": 3.5999,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 3.5e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": 3.35,
+                "ymax": 5.65,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 3.4e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": -5.65,
+                "ymax": -3.35,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.9e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": -3.25,
+                "ymax": -2.0,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.9e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": 2.0,
+                "ymax": 3.25,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.1e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": -6.5,
+                "ymax": -5.75,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.1e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": 5.75,
+                "ymax": 6.5,
+                "zmin": 3.5,
+                "zmax": 5.0
+              }
+            ]
+          },
+          "A_14.00_R0.30_laser": {
+            "total_mm3": 0.132989,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.132989,
+            "by_category_mm3": {
+              "elastic_retention_rib": 0.059996,
+              "elastic_snap_clip": 0.072993
+            },
+            "n_solids": 6,
+            "overlaps": [
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": -7.0655,
+                "ymax": -7.0,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": 7.0,
+                "ymax": 7.0655,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              }
+            ]
+          },
+          "B_14.00_R0.50_dalco_cnc": {
+            "total_mm3": 0.132989,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.132989,
+            "by_category_mm3": {
+              "elastic_retention_rib": 0.059996,
+              "elastic_snap_clip": 0.072993
+            },
+            "n_solids": 6,
+            "overlaps": [
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": -7.0655,
+                "ymax": -7.0,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": 7.0,
+                "ymax": 7.0655,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              }
+            ]
+          },
+          "C_14.00_R0.50_dogbone_R0.50": {
+            "total_mm3": 0.132989,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.132989,
+            "by_category_mm3": {
+              "elastic_retention_rib": 0.059996,
+              "elastic_snap_clip": 0.072993
+            },
+            "n_solids": 6,
+            "overlaps": [
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": -7.0655,
+                "ymax": -7.0,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_retention_rib",
+                "vol_mm3": 0.029998,
+                "xmin": -0.9775,
+                "xmax": 0.9775,
+                "ymin": 7.0,
+                "ymax": 7.0655,
+                "zmin": 4.525,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": -7.2243,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": 1.0125,
+                "xmax": 1.8057,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.018248,
+                "xmin": -1.8057,
+                "xmax": -1.0125,
+                "ymin": 7.0,
+                "ymax": 7.2243,
+                "zmin": 3.5,
+                "zmax": 3.7075
+              }
+            ]
+          }
+        }
+      },
+      "sw_kiswitch_mx_pcb": {
+        "provenance": {
+          "url": "https://raw.githubusercontent.com/kiswitch/kiswitch/aefcf65038d48d2666ff14530d482be3c350fa6e/library/3dmodels/3d-library.3dshapes/SW_Cherry_MX_PCB.stp",
+          "commit": "aefcf65038d48d2666ff14530d482be3c350fa6e",
+          "license": "MIT / CC-BY-SA-4.0 (KiCad library exception)",
+          "sha256": "ddf0fb3a776faa6105303efb98e39645e044c43b3ac03cbfe75d8eda28e297f4",
+          "local_path": "work/models/switches/kiswitch_SW_Cherry_MX_PCB.stp"
+        },
+        "solid_count": 7,
+        "normalization": [
+          "translate_z(-0.0425)",
+          "translate_xy(+0.0071, +0.0071)"
+        ],
+        "flange_datum_z_mm": 5.0,
+        "flange_error_vs_5p00_mm": 0.0,
+        "test_key_xy_mm": [
+          -133.35,
+          38.1
+        ],
+        "pins_max_center_err_mm": 0.1556,
+        "pins_overlap_bare_pcb_mm3": 0.131354,
+        "stem_top_z_above_pcb_mm": 15.4,
+        "cutouts": {
+          "P1.2_actual_R0.30": {
+            "total_mm3": 0.695965,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.695965,
+            "by_category_mm3": {
+              "elastic_crush_rib": 0.69,
+              "elastic_snap_clip": 0.005965
+            },
+            "n_solids": 8,
+            "overlaps": [
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              }
+            ]
+          },
+          "Dalco_actual_R0.50": {
+            "total_mm3": 0.703415,
+            "rigid_corner_or_body_mm3": 0.007286,
+            "elastic_total_mm3": 0.69613,
+            "by_category_mm3": {
+              "elastic_crush_rib": 0.69,
+              "elastic_snap_clip": 0.00613,
+              "rigid_corner_or_body": 0.007286
+            },
+            "n_solids": 15,
+            "overlaps": [
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.172535,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.172535,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.172465,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.172465,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.003151,
+                "xmin": -1.95,
+                "xmax": 1.95,
+                "ymin": 6.9999,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001726,
+                "xmin": 6.9769,
+                "xmax": 7.0,
+                "ymin": 5.8,
+                "ymax": 6.65,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001722,
+                "xmin": 6.977,
+                "xmax": 7.0,
+                "ymin": -6.65,
+                "ymax": -5.8,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001711,
+                "xmin": -7.0,
+                "xmax": -6.977,
+                "ymin": 6.5031,
+                "ymax": 6.65,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001707,
+                "xmin": -7.0,
+                "xmax": -6.977,
+                "ymin": -6.65,
+                "ymax": -6.5032,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001489,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": -7.081,
+                "ymax": -7.0001,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001489,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": -7.081,
+                "ymax": -7.0001,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.000192,
+                "xmin": 2.6443,
+                "xmax": 5.25,
+                "ymin": 6.9999,
+                "ymax": 7.0,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.000192,
+                "xmin": -5.25,
+                "xmax": -2.6443,
+                "ymin": 6.9999,
+                "ymax": 7.0,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.8e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": -3.25,
+                "ymax": -2.05,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 1.8e-05,
+                "xmin": 7.0,
+                "xmax": 7.0,
+                "ymin": 2.05,
+                "ymax": 3.25,
+                "zmin": 3.5,
+                "zmax": 5.0
+              }
+            ]
+          },
+          "A_14.00_R0.30_laser": {
+            "total_mm3": 0.695965,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.695965,
+            "by_category_mm3": {
+              "elastic_crush_rib": 0.69,
+              "elastic_snap_clip": 0.005965
+            },
+            "n_solids": 8,
+            "overlaps": [
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              }
+            ]
+          },
+          "B_14.00_R0.50_dalco_cnc": {
+            "total_mm3": 0.702809,
+            "rigid_corner_or_body_mm3": 0.006844,
+            "elastic_total_mm3": 0.695965,
+            "by_category_mm3": {
+              "elastic_crush_rib": 0.69,
+              "elastic_snap_clip": 0.005965,
+              "rigid_corner_or_body": 0.006844
+            },
+            "n_solids": 12,
+            "overlaps": [
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001711,
+                "xmin": -7.0,
+                "xmax": -6.977,
+                "ymin": -6.65,
+                "ymax": -6.5,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001711,
+                "xmin": 6.977,
+                "xmax": 7.0,
+                "ymin": -6.65,
+                "ymax": -6.5,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001711,
+                "xmin": 6.977,
+                "xmax": 7.0,
+                "ymin": 6.5,
+                "ymax": 6.65,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "rigid_corner_or_body",
+                "vol_mm3": 0.001711,
+                "xmin": -7.0,
+                "xmax": -6.977,
+                "ymin": 6.5,
+                "ymax": 6.65,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              }
+            ]
+          },
+          "C_14.00_R0.50_dogbone_R0.50": {
+            "total_mm3": 0.695965,
+            "rigid_corner_or_body_mm3": 0,
+            "elastic_total_mm3": 0.695965,
+            "by_category_mm3": {
+              "elastic_crush_rib": 0.69,
+              "elastic_snap_clip": 0.005965
+            },
+            "n_solids": 8,
+            "overlaps": [
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": 7.0,
+                "xmax": 7.05,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": -5.7,
+                "ymax": -3.4,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_crush_rib",
+                "vol_mm3": 0.1725,
+                "xmin": -7.05,
+                "xmax": -7.0,
+                "ymin": 3.4,
+                "ymax": 5.7,
+                "zmin": 3.5,
+                "zmax": 5.0
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": 7.0,
+                "ymax": 7.081,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": 1.1609,
+                "xmax": 1.95,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              },
+              {
+                "kind": "elastic_snap_clip",
+                "vol_mm3": 0.001491,
+                "xmin": -1.95,
+                "xmax": -1.1609,
+                "ymin": -7.081,
+                "ymax": -7.0,
+                "zmin": 3.5,
+                "zmax": 3.5468
+              }
+            ]
+          }
+        }
+      }
+    }
   }
 }
