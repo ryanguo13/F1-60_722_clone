@@ -1,5 +1,6 @@
 """Repeatable B-rep interference tests. Use the same dimensions as the generator."""
 from itertools import combinations
+from route import route
 from case import *
 from plate import KEYS, pcb_reference, _drills, _STAB_SPECS
 
@@ -49,6 +50,7 @@ def check():
     parts_in['plug']=cross(14,6,DB_Y+8.25,68,2.2,PORT_X,PORT_Z)
     parts_in['udb_heads']=cq.Compound.makeCompound([cyl(PORT_X+dx,DB_Y+dy,1.8,DB_Z+1.6,DB_Z+3.1)
                           for dx in (-7,7) for dy in (-6.25,6.25)])
+    parts_in["JST_route"]=cq.Compound.makeCompound(route())
     # Broad-phase culling at solid level for the 406-component PCB.
     components={k:[(s,s.BoundingBox()) for s in a.Solids()] for k,a in parts_in.items()}
     def overlap(A,B):

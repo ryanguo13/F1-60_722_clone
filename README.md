@@ -1,4 +1,23 @@
-# F1-60 722 Clone
+# F1-60 722 · MX WKL
+
+**当前版本 R2.1**　[工程图 PDF](rev2/out/F1-60_R2_A3.pdf) · [Fusion 归档](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配 STEP](rev2/out/assembly.step) · [定位板 DXF](rev2/out/plate.dxf) · [爆炸图](rev2/out/exploded.png)
+
+按 [GEONWORKS 的 EC 设计直播](https://www.youtube.com/watch?v=9K9gfXPvzw8&t=3879s) 与后续原型还原外形，内胆采用 MX、7u WKL 和 waffling60-DB。图中键帽和轴体用于展示。**尚未实体试装**，建议先看 [备料、试切与复建说明](rev2/README.md) 和 [1∶1 小样](rev2/out/coupons/)。
+
+![银色外壳、青绿键帽与后壁和底面的三视角预览](rev2/out/preview.png)
+
+壳宽 295.05 mm，斜面深 120 mm，倾角 9°，前缘理论金属高度 17 mm。[尺寸来源](rev2/video_notes.md) 区分了原视频标注、按比例估计及本版选值。机械装配含 19 个组件。需要查看电路板位置时，另下载 [含两块板的校核模型](rev2/out/fit_reference.zip)。
+
+本版通过数字校核，包括 75 个 PCB 孔位、68 条 DXF 闭环、7 个全尺寸封闭 STL，以及包含螺钉、焊脚、键帽和线束样规的 1,377 次布尔求交。退格卫星轴下方按 Ø4.5 × 2.0 mm 校核，与 C3 组件最小静态间隙为 0.659 mm。实际公差、行程和线材仍需试装。
+
+## 版本与来源
+
+新版文件集中在 [rev2](rev2/)。仓库根目录的 src、out 和 docs 是旧版资料，不能与 R2.1 零件混装。个人复刻与 GEONWORKS 无关联。PCB 几何来自仓库已有 [4pplet/waffling60](https://github.com/4pplet/waffling60) 与 [UDB C3](ref/udb_c3.step)，第三方文件保留各自许可。
+
+<details>
+<summary>展开历史版本说明，仅供参考</summary>
+
+## 旧版 F1-60 722 Clone
 
 以 [Geonworks F1-8X 722](https://geon.works/products/launcher60-keyboard-case) /
 [Launcher 60](https://geon.works/products/launcher60-keyboard-case) 的外形为目标，
@@ -38,3 +57,5 @@
 - `ref/dalco/` 来自 Hand Engineering 959 Mini，**CC BY-NC-SA 4.0**
 - `ref/waffling60/` 来自 [4pplet/waffling60](https://github.com/4pplet/waffling60)
 - 本复刻与 Geonworks 无关，仅供个人自用。
+
+</details>
