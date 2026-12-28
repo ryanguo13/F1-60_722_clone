@@ -8,3 +8,6 @@ src/measure_*.py
 src/probe_*.py
 src/close_all.py
 work/
+
+# Large uncompressed local fit model. The zipped STEP is versioned.
+/rev2/out/fit_reference.step
