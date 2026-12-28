@@ -50,7 +50,8 @@ def tray():
     shell=shell.cut(*wells).clean()
     shell=shell.cut(cross(W-13,8.4,D/2-TRIM_DEPTH,D/2+3,2.2,0,BAR_Z))
     # C3, USB relief and cable. Keep all four full support rings on the floor.
-    shell=shell.cut(block(19.6,18.1,DB_Z,0,2,PORT_X,DB_Y+.15))
+    # Flat rear of pocket spans the entire USB opening; avoid feather edges.
+    shell=shell.cut(block(19.6,18.1,DB_Z,0,.8,PORT_X,DB_Y+.15))
     shell=shell.cut(cross(18.0,8.2,DB_Y+9.1,68,2.8,PORT_X,PORT_Z))
     shell=shell.cut(block(11,16,DB_Z,0,1.5,PORT_X,34))
     shell=shell.cut(*[cyl(x,y,.8,DB_Z-C3_DEPTH,0) for x,y in C3_HOLES])

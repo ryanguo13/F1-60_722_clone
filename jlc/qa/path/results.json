@@ -1,0 +1,101 @@
+{
+  "holes": {
+    "total": 311,
+    "max_error": 0.0123111,
+    "probe_overlap_mm3": 0.0
+  },
+  "approach_aabb_hits": {
+    "C3_into_tray": [],
+    "PCB_into_tray_C3": []
+  },
+  "community_switch_screen": {
+    "source": "https://raw.githubusercontent.com/ConstantinoSchillebeeckx/cherry-mx-switch/faa0924ff4f1477f390a99956e143c1a055426a5/switch.step",
+    "pins_overlap_mm3": 0.0,
+    "flange_offset": 0.27000000000001734,
+    "plate_overlap_mm3": [
+      6.709882877797546,
+      0.0861721157292713
+    ],
+    "upper_overlap_0_2_4_mm3": {
+      "R1_1u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R1_2u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R2_1.5u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R2_1u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R3_1.75u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R3_1u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R3_2.25u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R4_2.25u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R4_1u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R4_1.75u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R4_1.5u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Convex_7u_plus": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "trial_width_radius": [
+      [
+        14.0,
+        0.3
+      ],
+      [
+        14.04,
+        0.3
+      ],
+      [
+        14.04,
+        0.08
+      ]
+    ],
+    "trial_clash_mm3": [
+      0.08617211572930461,
+      0.04468417157344412,
+      0.0
+    ]
+  }
+}

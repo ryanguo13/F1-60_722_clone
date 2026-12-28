@@ -22,11 +22,11 @@ def run():
         mesh(s,root/('TEST_'+name[3:]+'.stl'))
     a.export(str(root/'right_end.step'))
     # Short strip for plate material, MX clips, stabilizer and insert relief.
-    p=plate_p1().intersect(block(57.15,21.7,-2,1,0,114.5,39.55))
+    p=plate_p1().intersect(block(57.15,22.9,-2,1,0,114.5,38.95))
     assert p.isValid() and len(p.Solids())==1
     verify_dxf(p,root/'TEST_backspace.dxf',4)
     mesh(p,root/'TEST_backspace.stl')
-    space=plate_p1().intersect(block(142.875,21.7,-2,1,0,0,-39.55))
+    space=plate_p1().intersect(block(142.875,22.9,-2,1,0,0,-38.95))
     assert space.isValid() and len(space.Solids())==1
     verify_dxf(space,root/'TEST_space_7u.dxf',3)
     mesh(space,root/'TEST_space_7u.stl')

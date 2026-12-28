@@ -1,0 +1,320 @@
+{
+  "unit": "mm",
+  "sha256": {
+    "01_print/P1_BOTTOM.step": "44993e43679d32caa287d93feacd9d2b774180be7d4a87946dbb472d5dcf4e13",
+    "01_print/P1_BOTTOM.stl": "d853c5a9ee17fd9d84cc6f000e76d4ce317afb319932ac9793291ddceb0d863e",
+    "01_print/P1_TOP_6xM3.step": "6a727459918782058ee8d63b719768b3d84f05f33fda90e27e5b8721b5a4fd10",
+    "01_print/P1_TOP_6xM3.stl": "948d3f9cce09de831826dce1d1c41c04827142593c6ecc3af2174d2ac3acc2a4",
+    "01_print/P1_TRIM.step": "6129c1756bb998a6f20b75df5d24e4e290e106c8b2d6ce85bd115b9ba76c1523",
+    "01_print/P1_TRIM.stl": "d07a1d17de604163d252b18f05ebbba0744c802c389dc3ad0edbc5a22be118ce",
+    "02_plate/P1_MX_WKL_1p50.dxf": "d662958fddf382284df5d119855219ef4b3f5eb29903d2b11b03a652daa9c6ad",
+    "02_plate/P1_MX_WKL_1p50.step": "413e6beb6218359a5f31aaaff702a77dd34d8d32bd0727a385909d12df12819b",
+    "04_trial/OPTION_full_plate.stl": "9c5dd1a7f435296404bd48b601713c10666c0d91c8bee7a9d431a2482075d564",
+    "04_trial/right_end.step": "e7ac272a8ce8425ee323a71518c09ea062a3df750d49f7f4f9c65307f7c53181",
+    "04_trial/TEST_backspace.dxf": "a13510f33fae147e24859303310088038a32d2dae1a79ea8f54f11986184bedd",
+    "04_trial/TEST_backspace.stl": "0c58127c3ae1a44d13e6849539557d0f223c1c9e21a37320096e588cd7d79b52",
+    "04_trial/TEST_BOTTOM.stl": "63c501a1d465787cbb71f07d27ac1170859fdd1571f7ec85125594b4d8b3f561",
+    "04_trial/TEST_HANDLE.stl": "987d1aeded5dc7f78c681282950fa5fa734a808fec64dbdd42902d374c636313",
+    "04_trial/TEST_space_7u.dxf": "96f617ae4125350b6d14e45e9df94d1eb37ebc886fd5e646c9c7863015e6e811",
+    "04_trial/TEST_space_7u.stl": "2935c07f42eca601b4cf618d78c82e6d5755abb3ab93d87234d8e9f29c34555b",
+    "04_trial/TEST_TOP.stl": "1be4890dc60aacb457b65a211d5865014525a172a190d2b654cf661a59ae9d39",
+    "assembly.step": "f124b4b92e324b886bc606e9c4e24fe4cba3b9d1d07a8cfec62a165357cfdb10"
+  },
+  "stl": {
+    "P1_TOP_6xM3.stl": {
+      "triangles": 34216,
+      "extents_mm": [
+        295.04999,
+        125.6,
+        8.9
+      ],
+      "volume_mm3": 82061.26943,
+      "volume_deviation_percent": 0.00064,
+      "centroid_error_mm": 3e-05,
+      "bounds_error_mm": 1e-05,
+      "stl_to_cad_sample_mm": 0.01119,
+      "cad_to_stl_sample_mm": 0.00114,
+      "PA12_size_table": "within",
+      "wall": {
+        "rays": 100611,
+        "opposed_hits_under_5_mm": 7493,
+        "min_sample_mm": 3.375,
+        "examples_in_stl_frame": [
+          {
+            "mm": 3.375,
+            "at": [
+              -147.52499,
+              40.0197,
+              7.88964
+            ],
+            "outward": [
+              -1.0,
+              -0.0,
+              0.0
+            ]
+          }
+        ],
+        "core_center": [
+          -143.39999,
+          -58.675,
+          4.125
+        ],
+        "verified_inscribed_diameter_mm": 8.25
+      }
+    },
+    "TEST_TOP.stl": {
+      "triangles": 16832,
+      "extents_mm": [
+        52.525,
+        125.6,
+        8.9
+      ],
+      "volume_mm3": 18038.91578,
+      "volume_deviation_percent": 0.00072,
+      "centroid_error_mm": 8e-05,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.00381,
+      "cad_to_stl_sample_mm": 0.00246,
+      "PA12_size_table": "within"
+    },
+    "P1_BOTTOM.stl": {
+      "triangles": 25838,
+      "extents_mm": [
+        295.04999,
+        128.2093,
+        27.85774
+      ],
+      "volume_mm3": 235638.372,
+      "volume_deviation_percent": 0.00053,
+      "centroid_error_mm": 0.00014,
+      "bounds_error_mm": 0.00031,
+      "stl_to_cad_sample_mm": 0.00806,
+      "cad_to_stl_sample_mm": 0.00639,
+      "PA12_size_table": "within",
+      "wall": {
+        "rays": 274369,
+        "opposed_hits_under_5_mm": 168292,
+        "min_sample_mm": 2.05015,
+        "examples_in_stl_frame": [
+          {
+            "mm": 2.05015,
+            "at": [
+              121.00657,
+              59.39873,
+              14.88661
+            ],
+            "outward": [
+              1e-05,
+              0.98769,
+              0.15641
+            ]
+          }
+        ],
+        "core_center": [
+          113.10001,
+          52.99044,
+          7.125
+        ],
+        "verified_inscribed_diameter_mm": 14.25
+      }
+    },
+    "TEST_BOTTOM.stl": {
+      "triangles": 11316,
+      "extents_mm": [
+        52.525,
+        128.2093,
+        27.85774
+      ],
+      "volume_mm3": 50848.78535,
+      "volume_deviation_percent": 0.00088,
+      "centroid_error_mm": 0.0002,
+      "bounds_error_mm": 0.00031,
+      "stl_to_cad_sample_mm": 0.0062,
+      "cad_to_stl_sample_mm": 0.0062,
+      "PA12_size_table": "within"
+    },
+    "P1_TRIM.stl": {
+      "triangles": 7932,
+      "extents_mm": [
+        279.25,
+        7.6,
+        3.3
+      ],
+      "volume_mm3": 6719.55768,
+      "volume_deviation_percent": 0.0052,
+      "centroid_error_mm": 6e-05,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.00402,
+      "cad_to_stl_sample_mm": 0.00122,
+      "PA12_size_table": "within",
+      "wall": {
+        "rays": 19231,
+        "opposed_hits_under_5_mm": 8070,
+        "min_sample_mm": 3.20469,
+        "examples_in_stl_frame": [
+          {
+            "mm": 3.20469,
+            "at": [
+              -88.4704,
+              24.7739,
+              0.0
+            ],
+            "outward": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        ],
+        "core_center": [
+          -137.5,
+          25.925,
+          1.625
+        ],
+        "verified_inscribed_diameter_mm": 3.25
+      }
+    },
+    "TEST_HANDLE.stl": {
+      "triangles": 4112,
+      "extents_mm": [
+        44.625,
+        7.6,
+        3.3
+      ],
+      "volume_mm3": 1069.03381,
+      "volume_deviation_percent": 0.0058,
+      "centroid_error_mm": 0.0002,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.0018,
+      "cad_to_stl_sample_mm": 0.00123,
+      "PA12_size_table": "within"
+    },
+    "OPTION_full_plate.stl": {
+      "triangles": 41208,
+      "extents_mm": [
+        286.5,
+        100.8,
+        1.5
+      ],
+      "volume_mm3": 24055.70463,
+      "volume_deviation_percent": 3e-05,
+      "centroid_error_mm": 0.0,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.00362,
+      "cad_to_stl_sample_mm": 0.00061,
+      "PA12_size_table": "outside"
+    },
+    "TEST_backspace.stl": {
+      "triangles": 2736,
+      "extents_mm": [
+        57.14999,
+        22.9,
+        1.5
+      ],
+      "volume_mm3": 934.34538,
+      "volume_deviation_percent": 1e-05,
+      "centroid_error_mm": 4e-05,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.0005,
+      "cad_to_stl_sample_mm": 0.00058,
+      "PA12_size_table": "outside"
+    },
+    "TEST_space_7u.stl": {
+      "triangles": 2048,
+      "extents_mm": [
+        142.875,
+        22.9,
+        1.5
+      ],
+      "volume_mm3": 4174.26792,
+      "volume_deviation_percent": 4e-05,
+      "centroid_error_mm": 0.0,
+      "bounds_error_mm": 0.0,
+      "stl_to_cad_sample_mm": 0.00108,
+      "cad_to_stl_sample_mm": 0.0,
+      "PA12_size_table": "outside"
+    }
+  },
+  "dxf": {
+    "P1_MX_WKL_1p50.dxf": {
+      "closed_loops": 68,
+      "entities": 580,
+      "shortest_hole_to_outline_mm": 1.25,
+      "shortest_between_holes_mm": 1.438,
+      "net_area_mm2": 16037.13113
+    },
+    "TEST_backspace.dxf": {
+      "closed_loops": 5,
+      "entities": 43,
+      "shortest_hole_to_outline_mm": 1.25,
+      "shortest_between_holes_mm": 1.438,
+      "net_area_mm2": 622.89696,
+      "hole_to_new_crop_mm": 1.6
+    },
+    "TEST_space_7u.dxf": {
+      "closed_loops": 4,
+      "entities": 34,
+      "shortest_hole_to_outline_mm": 1.6,
+      "shortest_between_holes_mm": 46.65,
+      "net_area_mm2": 2782.84406,
+      "hole_to_new_crop_mm": 1.6
+    }
+  },
+  "inserts": {
+    "full": {
+      "pilot_diameter": 3.6,
+      "depth": 5,
+      "pilot_roof": 3.9,
+      "flat_square_checked": 14.2,
+      "wall_lower_bound_before_insert": 5.3,
+      "centers_in_stl_frame": [
+        [
+          -131.5,
+          -55.45
+        ],
+        [
+          -131.5,
+          55.45
+        ],
+        [
+          0.0,
+          -55.45
+        ],
+        [
+          0.0,
+          55.45
+        ],
+        [
+          131.5,
+          -55.45
+        ],
+        [
+          131.5,
+          55.45
+        ]
+      ]
+    },
+    "trial": {
+      "pilot_diameter": 3.6,
+      "depth": 5,
+      "pilot_roof": 3.9,
+      "flat_square_checked": 14.2,
+      "wall_lower_bound_before_insert": 5.3,
+      "centers_in_stl_frame": [
+        [
+          36.5,
+          -55.45
+        ],
+        [
+          36.5,
+          55.45
+        ]
+      ]
+    }
+  },
+  "rear_walls_step": {
+    "c3_bore_to_port": 2.05,
+    "rear_counterbore_to_trim": 2.15,
+    "port_to_trim": 2.13
+  }
+}

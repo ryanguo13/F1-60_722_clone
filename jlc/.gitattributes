@@ -1,0 +1,8 @@
+*.step -text
+*.dxf -text
+*.stl -text
+*.f3d -text
+*.pdf -text
+*.zip -text
+*.txt text eol=lf
+*.csv text eol=lf

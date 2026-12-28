@@ -1,0 +1,405 @@
+{
+  "inputs": {
+    "sha256": {
+      "jlc/out/assembly.step": "f124b4b92e324b886bc606e9c4e24fe4cba3b9d1d07a8cfec62a165357cfdb10",
+      "ref/udb_c3.step": "3cfa44ce4a490f55b7cf9b1cd060bf8e943a5e046399be9e114a1fb05e150eb0",
+      "ref/waffling60/waffling60-DB.step": "75283803a0ef1677af4e1c9dba956bf82124fe4de07565454a3dadda17874033",
+      "ref/waffling60/waffling60-DB-gbr.zip": "4829b2f275f6a4810b09399fe44480686eaaef73b48b04e1e72421faea9e5b8f",
+      "rev2/route.py": "c294aceee13679ca07ca1f68da75455c238b31cbe1285dbe18e2849e06e097f1"
+    },
+    "units": "mm, mm^2, mm^3",
+    "cadquery": "2.8.0",
+    "scope": "P1.2: digital checks, stress cases and expected failures, no production release"
+  },
+  "locks": {
+    "screw_positions": [
+      {
+        "x": -131.5,
+        "y": -55.45,
+        "length": 8,
+        "states": 5,
+        "foot": 1.327476,
+        "min_foot": 1.258082,
+        "min_seat_mm2": 4.919295
+      },
+      {
+        "x": 0,
+        "y": -55.45,
+        "length": 8,
+        "states": 3,
+        "foot": 1.327476,
+        "min_foot": 1.258082,
+        "min_seat_mm2": 13.069025
+      },
+      {
+        "x": 131.5,
+        "y": -55.45,
+        "length": 8,
+        "states": 5,
+        "foot": 1.327476,
+        "min_foot": 1.258082,
+        "min_seat_mm2": 4.919295
+      },
+      {
+        "x": -131.5,
+        "y": 55.45,
+        "length": 16,
+        "states": 5,
+        "foot": 10.774552,
+        "min_foot": 10.708541,
+        "min_seat_mm2": 4.919295
+      },
+      {
+        "x": 0,
+        "y": 55.45,
+        "length": 16,
+        "states": 3,
+        "foot": 10.774552,
+        "min_foot": 10.708541,
+        "min_seat_mm2": 13.069025
+      },
+      {
+        "x": 131.5,
+        "y": 55.45,
+        "length": 16,
+        "states": 5,
+        "foot": 10.774552,
+        "min_foot": 10.708541,
+        "min_seat_mm2": 4.919295
+      }
+    ],
+    "opposed_dx": 1.052,
+    "opposed_dy": 0.4436,
+    "P11": {
+      "at_center": -0.1936,
+      "at_end": -0.260181,
+      "head_at_end": -0.160181,
+      "driver_6_35": -0.335181
+    },
+    "P12": {
+      "at_center": 0.1064,
+      "at_end": 0.1064,
+      "head_at_end": 0.1064,
+      "driver_6_35": -0.0686
+    },
+    "P12_short_slot": {
+      "at_center": 0.1064,
+      "at_end": 0.094824,
+      "head_at_end": 0.094824,
+      "driver_6_35": -0.080176
+    },
+    "min_overlap": 2.7,
+    "min_tip_gap": 0.9,
+    "M3_pilot_range": [
+      3.3,
+      3.9
+    ],
+    "insert_outer_diameter": 4.0,
+    "M3_nominal_tip_gap": 1.7,
+    "M3_engagement_geometric": 3.0
+  },
+  "daughterboard": {
+    "insertion_samples": 15,
+    "max_clash": 0.0,
+    "tools": [
+      {
+        "x": 107,
+        "y": 41.45,
+        "diameter": 4.0,
+        "gap": 0.88459,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 107,
+        "y": 41.45,
+        "diameter": 5.0,
+        "gap": 0.618466,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 107,
+        "y": 41.45,
+        "diameter": 6.35,
+        "gap": 0.335811,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 107,
+        "y": 53.95,
+        "diameter": 4.0,
+        "gap": 0.528,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 107,
+        "y": 53.95,
+        "diameter": 5.0,
+        "gap": 0.028,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 107,
+        "y": 53.95,
+        "diameter": 6.35,
+        "gap": 0.0,
+        "db_clash": 1.436511,
+        "tray_clash": 7.906371
+      },
+      {
+        "x": 121,
+        "y": 41.45,
+        "diameter": 4.0,
+        "gap": 0.88459,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 121,
+        "y": 41.45,
+        "diameter": 5.0,
+        "gap": 0.618466,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 121,
+        "y": 41.45,
+        "diameter": 6.35,
+        "gap": 0.394,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 121,
+        "y": 53.95,
+        "diameter": 4.0,
+        "gap": 0.532,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 121,
+        "y": 53.95,
+        "diameter": 5.0,
+        "gap": 0.032,
+        "db_clash": 0.0,
+        "tray_clash": 0.0
+      },
+      {
+        "x": 121,
+        "y": 53.95,
+        "diameter": 6.35,
+        "gap": 0.0,
+        "db_clash": 1.426791,
+        "tray_clash": 7.906374
+      }
+    ],
+    "M2_4_entry": 2.4,
+    "raw_pilot_remainder": 2.1,
+    "pitch_margin_if_0_30_mismatch": -0.05,
+    "pilot_range": [
+      1.3,
+      1.9
+    ]
+  },
+  "usb": {
+    "tests": [
+      {
+        "height": 6.0,
+        "dz": 0,
+        "gap": 0.23,
+        "clash": 0.0
+      },
+      {
+        "height": 6.0,
+        "dz": -0.3,
+        "gap": 0.0,
+        "clash": 0.615017
+      },
+      {
+        "height": 6.0,
+        "dz": -0.5,
+        "gap": 0.0,
+        "clash": 2.530517
+      },
+      {
+        "height": 6.0,
+        "dz": 1.2,
+        "gap": 0.0,
+        "clash": 6.182243
+      },
+      {
+        "height": 5.5,
+        "dz": 0,
+        "gap": 0.48,
+        "clash": 0.0
+      },
+      {
+        "height": 5.5,
+        "dz": -0.3,
+        "gap": 0.18,
+        "clash": 0.0
+      },
+      {
+        "height": 5.5,
+        "dz": -0.5,
+        "gap": 0.0,
+        "clash": 0.169915
+      },
+      {
+        "height": 5.5,
+        "dz": 1.2,
+        "gap": 0.15,
+        "clash": 0.0
+      }
+    ]
+  },
+  "stack": {
+    "plate_top_gap": 0.575,
+    "plate_tray_gap": 0.8,
+    "plate_translation": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "max_clash": 0.0
+      },
+      {
+        "dx": 0.526,
+        "dy": 0.222,
+        "max_clash": 0.0
+      },
+      {
+        "dx": 0.526,
+        "dy": 0.3,
+        "max_clash": 0.0
+      },
+      {
+        "dx": 0.526,
+        "dy": 0.4,
+        "max_clash": 0.0
+      },
+      {
+        "dx": 0.8,
+        "dy": 0,
+        "max_clash": 0.0
+      },
+      {
+        "dx": 0,
+        "dy": 0.65,
+        "max_clash": 5.535
+      }
+    ],
+    "pad_contact_mm2": [
+      166.394845,
+      166.394845,
+      166.394845,
+      166.394845,
+      166.394845,
+      166.394845,
+      137.894845,
+      137.894845
+    ],
+    "stop": 3.1,
+    "nominal_compression": 0.2,
+    "min_compression": -0.026316,
+    "max_compression": 0.404762,
+    "pad_edge_Y": 0.35,
+    "tray_pad_Y": 0.35
+  },
+  "trim": {
+    "slot": 282.05,
+    "length": 279.25,
+    "adhesive": 0.2,
+    "nominal_side": 1.4,
+    "nominal_top": 0.4,
+    "old_total_X": -0.65,
+    "min_total_X": 0.5548,
+    "min_total_Z": 0.2,
+    "clash_dz_045": 17.953866
+  },
+  "hardware": {
+    "max_stab_drill_error": 0.012311,
+    "db_sensitivity": [
+      {
+        "head_h": 2.0,
+        "down": 0.0,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.65856,
+        "clash": 0.0
+      },
+      {
+        "head_h": 2.0,
+        "down": 0.7,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.0,
+        "clash": 0.126307
+      },
+      {
+        "head_h": 2.0,
+        "down": 0.9,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.0,
+        "clash": 0.735904
+      },
+      {
+        "head_h": 1.8,
+        "down": 0.0,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.85856,
+        "clash": 0.0
+      },
+      {
+        "head_h": 1.8,
+        "down": 0.7,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.15856,
+        "clash": 0.0
+      },
+      {
+        "head_h": 1.8,
+        "down": 0.9,
+        "x": 111.887,
+        "y": 45.085,
+        "gap": 0.0,
+        "clash": 0.126307
+      }
+    ],
+    "stabs_tray": 0.865,
+    "stabs_wire": 1.20856,
+    "pins_tray": 1.3,
+    "pins_wire": 2.748211,
+    "pins_db": 2.2
+  },
+  "cable": {
+    "tray": [
+      2.1,
+      0.8,
+      2.3
+    ],
+    "main": [
+      0.013812,
+      1.05856,
+      2.90856
+    ],
+    "db": [
+      194.227655,
+      3.900013,
+      0.03
+    ]
+  },
+  "boards": {
+    "pcb_tray": 1.089,
+    "pcb_db": 2.65856,
+    "pcb_bottom": -13.19144
+  }
+}

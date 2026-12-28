@@ -1,0 +1,9 @@
+scenario,overlap_mm3
+old_axis_-57.15,35.637442
+new_axis_-57.15,0.0
+old_axis_57.15,35.637442
+new_axis_57.15,0.0
+space_yaw_+0.0,0.0
+space_yaw_+0.2,0.0
+space_yaw_+1.0,0.135295
+space_yaw_-1.0,0.135295

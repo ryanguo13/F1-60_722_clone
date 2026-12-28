@@ -4,6 +4,12 @@
 
 **请停用旧版 7u 定位板和空格试片。** R2.1 和 P1.1 使用了主板上另一组 133.35 mm 孔，与本次核验的 114.30 mm 柱距 7u 键帽不兼容。P1.2 已修正打印版。金属版原文件保留，不能直接换用打印版定位板。请先试切，勿混用两版图纸与五金。
 
+[打印版监控与验收表](jlc/README.md) · [59 键校核 STEP 压缩包](jlc/qa/keycaps/P1_2_with_caps.zip) · [三页装配图](jlc/out/03_drawings/P1_assembly_A3.pdf) · [试制单](jlc/TRIAL.md)
+
+**只建议先做小样。** 开源轴体与整板轴孔的刚体模型存在干涉，需要用实际轴和板材试切。当前上盖开窗 287.25，试制前请核对文件版本。
+
+![打印版，按校核用的 59 颗实际 STEP 键帽渲染](jlc/out/preview.png)
+
 ## 金属版 R2.1 历史归档
 
 [工程图 PDF](rev2/out/F1-60_R2_A3.pdf) · [Fusion 归档](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配 STEP](rev2/out/assembly.step) · [爆炸图](rev2/out/exploded.png)

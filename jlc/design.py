@@ -45,17 +45,31 @@ def plate_p1():
     holes=[mx.translate((x,y,0)) for x,y,_ in KEYS]
     holes.extend(stab.translate((x,y,0)) for x,y in SLOTS)
     plate=cq.Solid.extrudeLinear(_rectangle(PLATE_W,H,R),holes,(0,0,-T))
-    tools=[block(18,8,-3,1,.85,x,math.copysign(47.55+4,y)) for x,y in SCREWS]
+    tools=[block(18.6,8,-3,1,.85,x,math.copysign(47.55+4,y)) for x,y in SCREWS]
     return plate.cut(*tools).clean()
 
-def rim():
+WINDOW_HALF=143.625
+
+def print_window(x):
+    # Extend only the two end walls. Keep WKL islands, end radii and Y.
+    y=48.125
+    a,b=104.775-9.025,104.775+9.025
+    tip=-29.075
+    path=[(-x,y),(-x,-y),(-b,-y),(-b,tip),(-a,tip),(-a,-y),
+          (a,-y),(a,tip),(b,tip),(b,-y),(x,-y),(x,y)]
+    w=cq.Workplane().polyline(path).close().val()
+    w=w.fillet2D(1.5,[v for v in w.Vertices() if abs(v.X)>140])
+    w=w.fillet2D(.55,[v for v in w.Vertices() if 90<abs(v.X)<120])
+    return cq.Solid.extrudeLinear(w,[],(0,0,14)).translate((0,0,-10))
+
+def rim(window_half=WINDOW_HALF):
     s=block(W,D,SEAT,0,1.5)
     s=round_edges(s,1.5,[e for e in s.Edges() if abs(e.Center().z)<.001])
     # Six lands extend to the window. The embedding tool contacts a flat surface.
     pocket=block(288.3,102.4,SEAT-1,-5.8,2.9)
     lands=[block(16.4,14,SEAT-2,-4,0,x,y-math.copysign(1.0,y)) for x,y in SCREWS]
     pocket=pocket.cut(*lands)
-    s=s.cut(pocket).cut(metal.cut_window()).clean()
+    s=s.cut(pocket).cut(print_window(window_half)).clean()
     edges=[e for e in s.Edges() if abs(e.Center().z)<.001 and
            abs(e.Center().x)<144 and abs(e.Center().y)<49]
     s=round_edges(s,.8,edges)
