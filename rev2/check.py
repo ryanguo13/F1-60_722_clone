@@ -1,7 +1,7 @@
 """Repeatable B-rep interference tests. Use the same dimensions as the generator."""
 from itertools import combinations
 from case import *
-from plate import KEYS, pcb_reference, _drills
+from plate import KEYS, pcb_reference, _drills, _STAB_SPECS
 
 def check():
     parts_in=parts()
@@ -20,17 +20,24 @@ def check():
     print('4 complete C3 seats, annuli D2.2 to D3.2')
     parts_in['C3']=udb_reference(PORT_X,DB_Y,DB_Z)
     parts_in['PCB']=pcb_reference().translate((0,0,PZ))
+    pcb_z=max(parts_in['PCB'].Solids(),key=lambda s:s.Volume()).BoundingBox().zmin
+    heads=[cyl(x,y+sign*d,2.25,pcb_z-2,pcb_z) for x,y,sign in _STAB_SPECS
+           for d in (8.255,-6.985)]
+    parts_in['stab_hardware']=cq.Compound.makeCompound(heads)
+    gap=min(h.distance(parts_in['C3']) for h in heads)
+    print('16 stabilizer envelopes D4.5 x 2 vs C3 minimum gap',round(gap,5))
+    assert gap>.65
     parts_in['caps']=cq.Compound.makeCompound([block(w*19.05-.65,18.4,-2,12,.75,x,y)
                                                for x,y,w in KEYS])
     # Individual pin envelopes below the PCB, with orientation from Excellon.
     holes=[(x,y) for d,x,y in _drills() if d==1.5]
     pins=[]
     for x,y,w in KEYS:
-        pins.append(cyl(x,y,1.8,PZ-9.0,PZ-6.60))
+        pins.append(cyl(x,y,1.8,PZ-9.5,PZ-6.60))
         for sign in (1,-1):
             pts=[(x+sign*a,y+sign*b) for a,b in ((2.54,5.08),(-3.81,2.54))]
             if all(min(math.dist(p,q) for q in holes)<.02 for p in pts):
-                pins.extend(cyl(u,v,.65,PZ-9.0,PZ-6.60) for u,v in pts)
+                pins.extend(cyl(u,v,.65,PZ-10.0,PZ-6.60) for u,v in pts)
                 break
         else:
             raise ValueError((x,y))

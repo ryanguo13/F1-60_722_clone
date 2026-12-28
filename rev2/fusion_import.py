@@ -24,7 +24,7 @@ def run(c):
         assert len(bodies)==19 and all(b.isSolid for b in bodies)
         bottom=next(o for o in root.allOccurrences if o.name.startswith('02_BOTTOM'))
         print('Base volume mm3:',bottom.component.bRepBodies.item(0).volume*1000)
-        doc.name='F1-60 722 MX WKL - R2 C3 verified'
+        doc.name='F1-60 722 MX WKL - R2.1 MX clearance'
         view=app.activeViewport
         cam=view.camera
         cam.isSmoothTransition=False
