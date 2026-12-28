@@ -38,11 +38,6 @@ def _run():
     wall = P["side_wall"]
 
     app = adsk.core.Application.get()
-    for d in list(app.documents):
-        try:
-            d.close(False)
-        except Exception:
-            pass
     doc = app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
     doc.name = "TOP"
     des = adsk.fusion.Design.cast(doc.products.itemByProductType("DesignProductType"))

@@ -32,11 +32,6 @@ def _run():
     poly = L["bar_outline"]()
     T = P["bar_t"]
     app = adsk.core.Application.get()
-    for d in list(app.documents):
-        try:
-            d.close(False)
-        except Exception:
-            pass
     doc = app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
     doc.name = "BAR"
     des = adsk.fusion.Design.cast(doc.products.itemByProductType("DesignProductType"))

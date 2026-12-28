@@ -38,11 +38,6 @@ def _run():
     hole_a = SIDE * SIDE * T
 
     app = adsk.core.Application.get()
-    for d in list(app.documents):
-        try:
-            d.close(False)
-        except Exception:
-            pass
     doc = app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
     doc.name = "PLATE"
     des = adsk.fusion.Design.cast(doc.products.itemByProductType("DesignProductType"))
