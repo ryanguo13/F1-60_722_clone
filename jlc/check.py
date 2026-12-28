@@ -7,6 +7,8 @@ from plate import KEYS, pcb_reference, _drills, _STAB_SPECS
 def check():
     parts_in=parts()
     check_rim(parts_in['01_TOP'],plate_p1())
+    assert PORT_Z-4.1-(BAR_Z+4.2)>2.1
+    print('Rear lip',round(PORT_Z-4.1-(BAR_Z+4.2),2))
     bottom=parts_in['02_BOTTOM']
     # Check all six screw/driver approach paths before the feet are installed.
     for i,(x,y) in enumerate(SCREWS):

@@ -13,7 +13,7 @@ for folder in (PRINT,FLAT):
 sys.path.insert(0,str(HERE.parent/'rev2'))
 import case as metal
 from case import block, cyl, cross, local, desk, round_edges, O, COS, SIN, ANGLE
-from case import W, PZ, SEAT, PORT_X, PORT_Z, DB_Z, DB_Y, BAR_Z
+from case import W, PZ, SEAT, PORT_X, PORT_Z, DB_Z, DB_Y
 from plate import make_plate
 from coupons import mesh,verify_dxf
 
@@ -27,6 +27,7 @@ SCREWS=[(x,y) for y in YS for x in XS]
 PILOT=3.6
 DEPTH=5
 STRIP_Y=49.4
+BAR_Z=-27.6   # 2.13 mm between port and trim slot
 FOOT=[(x,(y-BASE*SIN)/COS) for x,y in SCREWS]
 
 def plate_p1():
