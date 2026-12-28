@@ -1,0 +1,898 @@
+{
+  "meta": {
+    "units": "mm (angles in deg, areas in mm^2, volumes in mm^3)",
+    "provenance_labels": {
+      "measured_step": "Directly measured via CadQuery 2.8 / OCCT 7.9 from STEP geometry",
+      "official_datasheet": "Read directly from work/keys/mx.pdf (CHERRY MX Series pp. 10-2..10-4)",
+      "project_design": "JLC P1.2 parametric CAD (jlc/design.py, jlc/housing.py, rev2/plate.py)"
+    }
+  },
+  "dalco_959_mini": {
+    "source_files": {
+      "plate": "ref/dalco/PLATE_ANSI_V2.step",
+      "top": "ref/dalco/TOP_WKL_v2.step",
+      "bottom": "ref/dalco/BOTTOM_V3.step",
+      "drawing": "ref/dalco/DalcoMini Drawing v9.pdf"
+    },
+    "plate": {
+      "solid_count": 1,
+      "volume_mm3": 19540.2676,
+      "thickness_mm": 1.5,
+      "body_width_mm": 285.75,
+      "body_height_mm": 95.25,
+      "overall_width_with_tabs_mm": 285.75,
+      "overall_height_with_tabs_mm": 110.85105,
+      "outer_corner_radii_mm": [
+        0.5,
+        1.0,
+        1.075,
+        1.5,
+        1.6
+      ],
+      "z_range_shared_coords_mm": [
+        -0.0,
+        1.5
+      ],
+      "grid_center_shared_coords_mm": [
+        147.96919,
+        52.76
+      ],
+      "mx_cutout": {
+        "count_isolated": 56,
+        "width_mm": 14.0,
+        "height_mm": 14.0,
+        "corner_radius_mm": 0.5,
+        "corner_angle_deg": 90.0,
+        "switch_top_opening_notches": false,
+        "note": "56 isolated 14.00 x 14.00 R0.50 cutouts; multi-layout ANSI/ISO/split-BS/split-RShift/bottom-row slots merged into larger openings"
+      },
+      "stabilizer_cutouts_pcb_mount": {
+        "style": "Isolated PCB-mount stabilizer cutouts (plus merged cutouts for multi-layout BS & RShift)",
+        "isolated_count": 6,
+        "width_mm": 6.75,
+        "height_mm": 14.0,
+        "corner_radius_mm": 0.5,
+        "y_shift_mm": 1.0,
+        "y_shift_direction": "Toward Ø4.00 large stabilizer mounting hole (extends -6.000 mm toward Ø3.048 small hole and +8.000 mm toward Ø4.00 large hole from switch center)",
+        "instances": {
+          "spacebar_7u": {
+            "pitch_mm": 114.3,
+            "pitch_in": 4.5,
+            "rel_x_mm": [
+              -57.15,
+              57.15
+            ],
+            "row_rel_y_mm": -38.1,
+            "slot_center_rel_y_mm": -37.099,
+            "shift_mm": 1.0,
+            "large_hole_direction": "+Y (rear / toward number row; south-facing switch)",
+            "size_mm": [
+              6.75,
+              14.0
+            ],
+            "radius_mm": 0.5
+          },
+          "lshift_2p25u": {
+            "pitch_mm": 23.876,
+            "pitch_in": 0.94,
+            "rel_x_mm": [
+              -133.382,
+              -109.506
+            ],
+            "row_rel_y_mm": -19.05,
+            "slot_center_rel_y_mm": -20.049,
+            "shift_mm": -1.0,
+            "large_hole_direction": "-Y (front / toward spacebar; north-facing switch)",
+            "size_mm": [
+              6.75,
+              14.0
+            ],
+            "radius_mm": 0.5
+          },
+          "enter_2p25u": {
+            "pitch_mm": 23.876,
+            "pitch_in": 0.94,
+            "rel_x_mm": [
+              109.506,
+              133.382
+            ],
+            "row_rel_y_mm": 0.0,
+            "slot_center_rel_y_mm": -0.999,
+            "shift_mm": -1.0,
+            "large_hole_direction": "-Y (front / toward spacebar; north-facing switch)",
+            "size_mm": [
+              6.75,
+              14.0
+            ],
+            "radius_mm": 0.5
+          },
+          "backspace_2u_multi_layout": {
+            "pitch_mm": 23.876,
+            "pitch_in": 0.94,
+            "stab_tab_rel_x_mm": [
+              111.887,
+              135.763
+            ],
+            "stab_tab_width_mm": 6.75,
+            "row_rel_y_mm": 38.1,
+            "merged_loop_size_mm": [
+              33.05,
+              15.0
+            ],
+            "stab_y_extent_from_center_mm": [
+              -8.0,
+              7.0
+            ],
+            "large_hole_direction": "-Y (front / toward spacebar; north-facing switch)",
+            "radius_mm": 0.5,
+            "note": "Merged ANSI 2u + split 1u+1u BS cutout; +Y side stays at +7.000 mm to match split switch cutouts, -Y side protrudes -8.000 mm for stab tabs"
+          },
+          "rshift_multi_layout": {
+            "pitch_mm": 23.876,
+            "pitch_in": 0.94,
+            "stab_tab_rel_x_mm": [
+              104.743,
+              128.619
+            ],
+            "stab_tab_width_mm": 6.75,
+            "row_rel_y_mm": -19.05,
+            "merged_loops_size_mm": [
+              [
+                23.525,
+                15.0
+              ],
+              [
+                15.106,
+                15.0
+              ]
+            ],
+            "stab_y_extent_from_center_mm": [
+              -8.0,
+              7.0
+            ],
+            "large_hole_direction": "-Y (front)",
+            "radius_mm": 0.5
+          }
+        }
+      },
+      "mounting_tabs_and_flex_slots": {
+        "mount_style": "Top-mount (5 tabs screwed upward into TOP_WKL_v2 bosses at z=1.500 mm)",
+        "tab_count": 5,
+        "tab_positions_rel_x_mm": {
+          "front_2": [
+            -104.775,
+            104.775
+          ],
+          "rear_3": [
+            -104.775,
+            0.0,
+            104.775
+          ]
+        },
+        "tab_protrusion_beyond_body_mm": {
+          "front": 7.8005,
+          "rear": 7.8006
+        },
+        "tab_span_width_excl_fillets_mm": 15.424,
+        "tab_screw_u_slot_width_mm": 3.2,
+        "tab_screw_u_slot_radius_mm": 1.6,
+        "tab_isolation_flex_slots": {
+          "count": 5,
+          "size_mm": [
+            19.05,
+            1.0
+          ],
+          "note": "4x SLOT R0.50 (180° semicircles) + 1x RECT sharp-cornered (idx=80 Front-R, CAD artifact)"
+        },
+        "gaskets": false,
+        "relief_cuts": "11x 2.00x14.00 R0.50, 1x 2.00x13.854 R0.50, 2x 2.00x33.05 R0.50 vertical plate relief/flex slots between key clusters"
+      },
+      "inner_corner_dogbones": false,
+      "narrowest_webs_mm": {
+        "cutout_to_outer_edge_including_flex_slot": {
+          "dist": 0.2625,
+          "idx": 88,
+          "class": "SLOT_19.050x1.000_R[0.5]",
+          "cx": 43.19419,
+          "cy": 6.39845
+        },
+        "cutout_to_outer_edge_other_4_flex_slots": {
+          "dist": 0.7625,
+          "idx": 80,
+          "class": "RECT_19.050x1.000",
+          "cx": 252.74419,
+          "cy": 6.39845
+        },
+        "cutout_to_outer_edge_excluding_flex_slots": {
+          "dist": 1.56048,
+          "idx": 1,
+          "class": "RRECT_6.750x14.000_R[0.5]",
+          "cx": 90.81919,
+          "cy": 15.66095
+        },
+        "cutout_to_cutout_including_flex_slot": {
+          "dist": 0.7625,
+          "i": 69,
+          "j": 88,
+          "cls_i": "MX_14_R",
+          "cls_j": "SLOT_19.050x1.000_R[0.5]",
+          "ci": [
+            43.19419,
+            14.66095
+          ],
+          "cj": [
+            43.19419,
+            6.39845
+          ]
+        },
+        "vertical_relief_slot_to_stab_slot": {
+          "dist": 1.47425,
+          "i": 29,
+          "j": 40,
+          "cls_i": "RRECT_2.000x33.050_R[0.5]",
+          "cls_j": "RRECT_6.750x14.000_R[0.5]",
+          "ci": [
+            8.73819,
+            24.18595
+          ],
+          "cj": [
+            14.58744,
+            32.71095
+          ]
+        },
+        "mx_to_adjacent_stab_slot": {
+          "dist": 1.563,
+          "i": 2,
+          "j": 74,
+          "cls_i": "RRECT_6.750x14.000_R[0.5]",
+          "cls_j": "MX_14_R",
+          "ci": [
+            281.35094,
+            51.76095
+          ],
+          "cj": [
+            269.41294,
+            52.76095
+          ]
+        },
+        "mx_to_adjacent_mx_1u_pitch": 5.05
+      }
+    },
+    "housing_z_stack": {
+      "shared_coord_system": true,
+      "typing_angle_deg": 7.0,
+      "top_outer_mm": [
+        299.402078,
+        115.249574,
+        9.0
+      ],
+      "top_z_range_mm": [
+        0.3,
+        9.3
+      ],
+      "top_plate_tab_seat_z_mm": 1.5,
+      "plate_z_range_mm": [
+        0.0,
+        1.5
+      ],
+      "bottom_z_range_mm": [
+        -21.0465,
+        1.3
+      ],
+      "bottom_seam_flange_z_mm": 0.3,
+      "bottom_locating_bosses_top_z_mm": 1.3,
+      "bottom_tab_relief_step_z_mm": -3.0,
+      "bottom_main_inner_floor_z_mm": -9.0,
+      "bezel_top_above_plate_top_mm": 7.8,
+      "plate_bot_to_bottom_inner_floor_mm": 9.0,
+      "implied_pcb_top_z_at_5mm_mx_stack_mm": -3.5,
+      "implied_pcb_bot_to_floor_1p6mm_pcb_mm": 3.9,
+      "top_window": {
+        "width_mm": 287.702,
+        "height_mm": 97.2,
+        "outer_corner_radius_mm": 2.05,
+        "clearance_from_15u_grid_per_side_mm": {
+          "x": 0.976,
+          "y": 0.975
+        }
+      },
+      "wkl_blockers": {
+        "count": 2,
+        "width_mm": 18.05,
+        "center_rel_x_mm": [
+          -104.776,
+          104.776
+        ],
+        "tip_rel_y_mm": -29.074,
+        "extension_above_window_bottom_mm": 19.525,
+        "inner_tip_corners": "sharp (0 mm radius) in TOP_WKL_v2.step"
+      },
+      "inner_cavity_clearances": {
+        "top_main_cavity_mm": [
+          286.702,
+          96.2
+        ],
+        "bottom_upper_cavity_mm": [
+          286.702,
+          96.2
+        ],
+        "plate_body_to_cavity_per_side_mm": {
+          "left": 0.475,
+          "right": 0.477,
+          "front": 0.475,
+          "rear": 0.475
+        }
+      },
+      "shared_coord_interferences_mm3": {
+        "plate_vs_top_intersect_mm3": 0.0,
+        "plate_vs_top_dist_mm": 0.0,
+        "plate_vs_bot_intersect_mm3": 0.0,
+        "plate_vs_bot_dist_mm": 0.4745,
+        "top_vs_bot_intersect_mm3": 0.0,
+        "top_vs_bot_dist_mm": 0.0
+      },
+      "drawing_notes_summary": {
+        "file": "ref/dalco/DalcoMini Drawing v9.pdf",
+        "title": "Dalco 959 Mini v1.0.0 (Rev 3 / Document status Revision 4, 15/10/2020, Lewis Flude)",
+        "pcb_or_switch_clearance_notes_present": false,
+        "fastener_callouts": [
+          "8x Ø2.05 mm × 6 mm / M2.5×0.45 × 5 mm (case screws; 8x M2.5×8 mm socket cap)",
+          "5x Ø2.5 mm × 6 mm / M3×0.5 × 5 mm (plate top-mount; 5x M3×6 mm button cap)",
+          "4x Ø1.25 mm × 4 mm / M1.6×0.35 × 3.5 mm (4x M1.6×6 mm socket cap)",
+          "4x Ø1.6 mm × 3 mm / M2×0.4 × 2.5 mm (4x M2×4 mm socket cap)",
+          "2x Ø2.5 mm × 3 mm / M3×0.5 × 2.5 mm (2x M3×6 mm countersunk)"
+        ]
+      }
+    }
+  },
+  "geonworks_render_steps": {
+    "F1-8X_722_RENDER.stp": {
+      "path": "ref/F1-8X_722_RENDER.stp",
+      "solid_count": 2,
+      "shell_count": 2,
+      "products": [
+        "F1-8X 722 _ RENDER",
+        "BOTTOM",
+        "TOP"
+      ],
+      "bbox_mm": {
+        "xmin": 101.727728,
+        "xmax": 458.690228,
+        "xlen": 356.9625,
+        "ymin": -31.993755,
+        "ymax": 115.978789,
+        "ylen": 147.972544,
+        "zmin": 98.138632,
+        "zmax": 136.47721,
+        "zlen": 38.338577
+      },
+      "has_extractable_plate": false,
+      "has_extractable_pcb": false,
+      "has_switch_or_stab_models": false,
+      "conclusion": "Exterior render-only housing shells (TOP + BOTTOM only)"
+    },
+    "F2-60_RENDER.stp": {
+      "path": "ref/F2-60_RENDER.stp",
+      "solid_count": 11,
+      "shell_count": 100,
+      "closed_shells": 11,
+      "open_shells": 89,
+      "products": [
+        "F2-60_RENDER",
+        "TOP",
+        "BOT",
+        "WEIGHT_1",
+        "WEIGHT_2",
+        "PARTS",
+        "60_feet_284",
+        "60_feet_290",
+        "unified_db_c_final v5",
+        "Board",
+        "USB",
+        "HRO__TYPE-C-31-M-12",
+        "DB_BL",
+        "PLATE",
+        "PCB"
+      ],
+      "bbox_mm": {
+        "xmin": 55.1875,
+        "xmax": 354.38725,
+        "xlen": 299.19975,
+        "ymin": -170.733645,
+        "ymax": -54.057911,
+        "ylen": 116.675735,
+        "zmin": -13.360148,
+        "zmax": 22.789214,
+        "zlen": 36.149362
+      },
+      "has_extractable_plate": true,
+      "has_extractable_pcb": true,
+      "has_switch_or_stab_models": false,
+      "extracted_plate_summary": {
+        "tilt_deg": 9.0,
+        "thickness_mm": 1.5,
+        "flat_bbox_x": 285.701,
+        "flat_bbox_y": 96.1,
+        "flat_bbox_z": 1.5,
+        "top_face_area": 11726.97,
+        "top_face_inners": 93,
+        "bot_face_inners": 96,
+        "mx_dims": [
+          {
+            "count": 47,
+            "w": 14.0,
+            "h": 14.0,
+            "radii": [
+              0.75
+            ]
+          }
+        ],
+        "top_classes": [
+          [
+            "MX_14",
+            47
+          ],
+          [
+            "OTHER_1.50x12.00_L4A4",
+            16
+          ],
+          [
+            "OTHER_16.00x14.00_L4A4",
+            5
+          ],
+          [
+            "OTHER_12.00x1.50_L4A4",
+            3
+          ],
+          [
+            "OTHER_10.00x1.50_L4A4",
+            3
+          ],
+          [
+            "OTHER_3.00x12.00_L4A4",
+            3
+          ],
+          [
+            "OTHER_16.00x10.00_L4A4",
+            2
+          ],
+          [
+            "OTHER_18.00x9.00_L4A4",
+            2
+          ],
+          [
+            "OTHER_2.50x12.00_L4A4",
+            2
+          ],
+          [
+            "OTHER_13.00x17.20_L4A4",
+            2
+          ],
+          [
+            "OTHER_35.05x17.92_L16A20",
+            1
+          ],
+          [
+            "OTHER_37.39x35.01_L25A26",
+            1
+          ],
+          [
+            "OTHER_41.19x17.92_L18A20",
+            1
+          ],
+          [
+            "OTHER_16.00x17.20_L4A4",
+            1
+          ],
+          [
+            "OTHER_18.38x17.20_L10A12",
+            1
+          ]
+        ]
+      },
+      "extracted_plate_stab_loops_sample": [
+        [
+          35.048,
+          17.924,
+          127.44,
+          38.8,
+          16,
+          20,
+          [
+            0.3,
+            0.75,
+            1.0
+          ]
+        ],
+        [
+          37.389,
+          35.012,
+          124.84,
+          9.25,
+          25,
+          26,
+          [
+            0.3,
+            0.75,
+            1.0
+          ]
+        ],
+        [
+          41.194,
+          17.924,
+          124.36,
+          -18.35,
+          18,
+          20,
+          [
+            0.3,
+            0.75,
+            1.0
+          ]
+        ],
+        [
+          16.0,
+          17.2,
+          -55.93,
+          -37.0,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ],
+        [
+          18.38,
+          17.2,
+          64.33,
+          -37.0,
+          10,
+          12,
+          [
+            0.5,
+            0.75,
+            1.0
+          ]
+        ],
+        [
+          16.0,
+          14.0,
+          84.57,
+          -37.4,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ],
+        [
+          13.0,
+          17.2,
+          -36.47,
+          -37.0,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ],
+        [
+          16.0,
+          14.0,
+          -77.35,
+          -37.4,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ],
+        [
+          13.0,
+          17.2,
+          43.7,
+          -37.0,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ],
+        [
+          16.0,
+          14.0,
+          3.61,
+          -37.4,
+          4,
+          4,
+          [
+            0.75
+          ]
+        ]
+      ],
+      "note": "Despite _RENDER filename, contains full Solid 9 PLATE (1.50 mm thick, 9° tilt, 47x MX 14.00x14.00 R0.75, 17.20 mm tall stab cutouts shifted +0.40 mm) and Solid 10 PCB (609 inner wires). 89 open shells belong to the HRO TYPE-C-31-M-12 USB-C connector."
+    },
+    "FROG_MINI_RENDER.stp": {
+      "path": "FROG_MINI_RENDER.stp (repo root, read-only)",
+      "solid_count": 9,
+      "shell_count": 98,
+      "closed_shells": 9,
+      "open_shells": 89,
+      "products": [
+        "FROG_MINI_RENDER",
+        "TOP",
+        "BOTTOM",
+        "PARTS",
+        "FEET",
+        "WEIGHT_2",
+        "WEIGHT_1",
+        "h60_unioutline v1",
+        "PLATE"
+      ],
+      "bbox_mm": {
+        "xmin": -6.526479,
+        "xmax": 292.225,
+        "xlen": 298.751479,
+        "ymin": -104.437248,
+        "ymax": 10.108381,
+        "ylen": 114.545629,
+        "zmin": -13.748787,
+        "zmax": 14.462786,
+        "zlen": 28.211573
+      },
+      "has_extractable_plate": true,
+      "has_extractable_pcb": true,
+      "has_switch_or_stab_models": false,
+      "extracted_plate_summary": {
+        "tilt_deg": 6.0,
+        "thickness_mm": 1.5,
+        "flat_bbox_x": 286.7,
+        "flat_bbox_y": 101.2,
+        "flat_bbox_z": 1.5,
+        "top_face_area": 12372.75,
+        "top_face_inners": 104,
+        "bot_face_inners": 122,
+        "mx_dims": [
+          {
+            "count": 47,
+            "w": 14.0,
+            "h": 14.0,
+            "radii": [
+              0.75
+            ]
+          }
+        ],
+        "top_classes": [
+          [
+            "MX_14",
+            47
+          ],
+          [
+            "OTHER_1.50x12.00_L2A2",
+            22
+          ],
+          [
+            "OTHER_3.50x12.00_L4A4",
+            8
+          ],
+          [
+            "OTHER_16.38x14.00_L4A4",
+            6
+          ],
+          [
+            "OTHER_12.00x1.50_L2A2",
+            4
+          ],
+          [
+            "OTHER_1.50x17.99_L3A1",
+            2
+          ],
+          [
+            "OTHER_22.84x8.62_L4A4",
+            2
+          ],
+          [
+            "OTHER_11.77x21.00_L4A3",
+            1
+          ],
+          [
+            "OTHER_33.05x21.00_L20A19",
+            1
+          ],
+          [
+            "OTHER_40.19x20.00_L20A20",
+            1
+          ],
+          [
+            "OTHER_7.01x21.00_L4A4",
+            1
+          ],
+          [
+            "OTHER_4.63x21.00_L4A4",
+            1
+          ],
+          [
+            "OTHER_25.91x14.00_L4A3",
+            1
+          ],
+          [
+            "OTHER_26.19x1.50_L2A2",
+            1
+          ],
+          [
+            "OTHER_12.00x1.51_L4A4",
+            1
+          ]
+        ]
+      },
+      "note": "Relevant 60% Geonworks reference (read-only). Contains Solid 8 PLATE (1.50 mm thick, 6° tilt, 47x MX 14.00x14.00 R0.75, 21.00 mm tall multi-layout stab clusters with R0.30/R0.75 arcs) and Solid 6 h60_unioutline PCB (609 inner wires)."
+    }
+  },
+  "cherry_mx_datasheet": {
+    "source": "work/keys/mx.pdf (CHERRY MX Series pp. 10-2, 10-3, 10-4)",
+    "plate_thickness_p10_4": {
+      "in": "0.06 ± 0.004",
+      "mm": "1.524 ± 0.102 (metric nominal 1.50 ± 0.10)"
+    },
+    "pcb_thickness_p10_3": {
+      "in": "0.06 ± 0.006",
+      "mm": "1.524 ± 0.152"
+    },
+    "pcb_top_to_plate_top_p10_3": {
+      "in": "0.197 +0.012 / -0.0",
+      "mm": "5.004 +0.305 / -0.0 (5.00 nominal)"
+    },
+    "mx_cutout_p10_4": {
+      "width_in": "0.551 ± 0.002",
+      "width_mm": "13.995 ± 0.051 (14.00 ± 0.05)",
+      "height_in": "0.551 ± 0.002",
+      "height_mm": "13.995 ± 0.051 (14.00 ± 0.05)",
+      "max_inner_corner_radius_in": "R0.012 max",
+      "max_inner_corner_radius_mm": "R0.305 max (R0.30 max)",
+      "edge_callouts": "D2 DIN6784 / C3 DIN6784"
+    },
+    "switch_body_p10_2": {
+      "overall_flange_footprint_in": "0.61 × 0.61",
+      "overall_flange_footprint_mm": "15.6 × 15.6",
+      "height_pcb_top_to_stem_top_mm": 11.6,
+      "pcb_top_to_flange_mm": 5.0,
+      "pin_below_pcb_top_mm": 3.3,
+      "clip_or_chamfer_dims_specified": false
+    },
+    "pcb_mount_stabilizer_p10_3_and_p10_4": {
+      "note": "p. 10-4 cutout drawings are for PLATE-MOUNT leveling mechanism kits (G99-0224/0225/0226/0379), NOT PCB-mount isolated cutouts. PCB-mount hole pattern is on p. 10-3 'Spacebar without frame'.",
+      "large_hole_dia_in": "Ø0.157 ± 0.002",
+      "large_hole_dia_mm": "3.988 ± 0.051 (~Ø4.00)",
+      "small_hole_dia_in": "Ø0.120 ± 0.004",
+      "small_hole_dia_mm": "3.048 ± 0.102",
+      "hole_to_hole_span_in": "0.600 ± 0.004",
+      "hole_to_hole_span_mm": "15.240 ± 0.102",
+      "small_hole_offset_from_switch_center_in": "0.275 ± 0.004",
+      "small_hole_offset_from_switch_center_mm": "6.985 ± 0.102",
+      "large_hole_offset_from_switch_center_in": "0.325 (derived: 0.600 - 0.275)",
+      "large_hole_offset_from_switch_center_mm": "8.255",
+      "pitches": {
+        "2u_2p25u_2p75u": {
+          "in": 0.94,
+          "mm": 23.876
+        },
+        "3u": {
+          "in": 1.5,
+          "mm": 38.1
+        },
+        "7u_cylin": {
+          "in": 4.5,
+          "mm": 114.3
+        },
+        "8u_9u_10u": {
+          "in": 5.25,
+          "mm": 133.35
+        }
+      }
+    }
+  },
+  "jlc_p1_2": {
+    "source_files": [
+      "jlc/design.py",
+      "jlc/housing.py",
+      "rev2/plate.py",
+      "jlc/out/02_plate/P1_MX_WKL_1p50.step"
+    ],
+    "plate": {
+      "solid_count": 1,
+      "volume_mm3": 24055.6967,
+      "thickness_mm": 1.5,
+      "outer_mm": [
+        286.5,
+        100.8
+      ],
+      "outer_corner_radius_mm": 2.4,
+      "screw_notches": "6x edge notches (18.60 x 2.85 mm deep into edge, R0.85) at x=±131.5, 0; y=±47.55..±50.40",
+      "mx_cutout": {
+        "count": 59,
+        "width_mm": 14.0,
+        "height_mm": 14.0,
+        "corner_radius_mm": 0.3
+      },
+      "stabilizer_cutouts": {
+        "count": 8,
+        "width_mm": 7.0,
+        "height_mm": 17.2,
+        "corner_radius_mm": 0.5,
+        "y_shift_mm": 0.4,
+        "y_shift_direction": "Toward Ø4.00 large hole (extends -8.200 mm toward Ø3.048, +9.000 mm toward Ø4.00)",
+        "pitch_7u_mm": 114.3,
+        "pitch_7u_note": "Changed from rev2/plate.py 133.350 mm (5.25\") to 114.300 mm (4.50\") in jlc/design.py",
+        "pitch_2u_mm": 23.876
+      },
+      "narrowest_webs_mm": {
+        "cutout_to_outer_edge_or_notch": {
+          "dist": 1.25,
+          "idx": 66,
+          "class": "RRECT_7.000x17.200_R[0.5]",
+          "cx": 135.763,
+          "cy": 37.7
+        },
+        "cutout_to_outer_edge_mx": {
+          "dist": 2.45,
+          "idx": 0,
+          "class": "MX_14_R",
+          "cx": -128.5875,
+          "cy": -38.1
+        },
+        "mx_to_adjacent_stab_slot": {
+          "dist": 1.438,
+          "i": 4,
+          "j": 5,
+          "cls_i": "MX_14_R",
+          "cls_j": "RRECT_7.000x17.200_R[0.5]",
+          "ci": [
+            -121.44375,
+            -19.05
+          ],
+          "cj": [
+            -109.50575,
+            -19.45
+          ]
+        },
+        "mx_to_adjacent_mx_1u_pitch": 5.05
+      }
+    },
+    "housing": {
+      "typing_angle_deg": 9.0,
+      "outer_mm": [
+        295.05,
+        125.6
+      ],
+      "plate_z_range_mm": [
+        -8.1,
+        -6.6
+      ],
+      "seam_seat_z_mm": -8.9,
+      "window_mm": [
+        287.25,
+        96.25
+      ],
+      "window_corner_radius_mm": 1.5,
+      "wkl_blockers": {
+        "width_mm": 18.05,
+        "center_rel_x_mm": [
+          -104.775,
+          104.775
+        ],
+        "tip_rel_y_mm": -29.075,
+        "inner_tip_radius_mm": 0.55
+      }
+    }
+  },
+  "manufacturing_implications_1p50mm": {
+    "cnc_endmill_constraints": {
+      "R0.30_mm_mx_corners": "Requires Ø0.60 mm endmill max (2.5xD stickout for 1.50 mm plate — fragile, high chatter/breakage risk, slow feeds, often unavailable in standard JLC CNC metal tiers where min internal radius is typically R0.5–R1.0 mm).",
+      "R0.50_mm_corners_dalco_and_p1_stab": "Requires Ø1.00 mm endmill max (1.5xD stickout for 1.50 mm plate — much more robust and standard for JLC CNC aluminum/brass).",
+      "R0.75_mm_corners_geon_f2_frog": "Uses Ø1.50 mm endmill (1.0xD stickout — very rigid and fast CNC cutting; relies on MX switch lower housing corner bevels clearing R0.75).",
+      "sharp_0mm_corners": "Dalco idx=80 (Front-R 19.05x1.00 flex slot) has L4A0 sharp 90° corners in STEP — cannot be milled sharply without radius or relief."
+    },
+    "laser_cutting": "Typical fiber-laser kerf on 1.50 mm Al/SS/brass is ~0.10–0.20 mm (spot ~Ø0.10–0.15 mm), easily achieving R0.30 mm and even R0.05–R0.10 mm corners without micro-endmill breakage. However, laser cutting heats thin 0.26–0.76 mm flex webs (Dalco's 0.2625 mm web is too thin for reliable CNC or thermal laser warping!).",
+    "dogbones_and_reliefs": "Dalco uses NO dogbones on its 56 MX cutouts (relying on R0.50). For CNC milling of 1.50 mm MX plates, either R0.50–R0.75 (matching Dalco/Geonworks — test switch fit first, especially tight-housing switches) OR small dogbone/t-bone corner reliefs (if using Ø1.0–1.5 mm endmill while preserving 14.00 mm flat bearing walls for retention clips) are strongly recommended over Ø0.60 mm milling."
+  }
+}
