@@ -1,72 +1,113 @@
-# F1-60 722 · MX WKL
+# F1-60 722 · MX WKL（P1.2）
 
-**嘉立创打印试装版 P1.2**　[一键下单包 production/](production/) · [打印拆件](jlc/out/01_print/) · [专用定位板](jlc/out/02_plate/) · [局部试件](jlc/out/04_trial/) · [Fusion](jlc/out/F1-60_JLC_P1.f3d)
+**简体中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-**请停用旧版 7u 定位板和空格试片。** R2.1 和 P1.1 使用了主板上另一组 133.35 mm 孔，与本次核验的 114.30 mm 柱距 7u 键帽不兼容。P1.2 已修正打印版。金属版原文件保留，不能直接换用打印版定位板。请先试切，勿混用两版图纸与五金。
+按 **60% WKL ANSI** 复刻的 Geonworks F1-60 722 风格键盘外壳，当前推荐版本为嘉立创打印试装版 **P1.2**。所有直接下单文件已打包在 [`production/`](production/)，数字验证已全部通过，**请先做局部小样试装**再投整机首件。
 
-[打印版监控与验收表](jlc/README.md) · [59 键校核 STEP 压缩包](jlc/qa/keycaps/P1_2_with_caps.zip) · [三页装配图](jlc/out/03_drawings/P1_assembly_A3.pdf) · [试制单](jlc/TRIAL.md)
+[一键下单包](production/) · [下单备注与细节](production/README.md) · [首轮试制单](jlc/TRIAL.md) · [全装配验证](jlc/qa/assembly/README.md) · [参考资料索引](ref/README.md)
 
-**只建议先做小样。** 两款 `5.00 mm` 权威 MX 轴体与 3 套独立 PCB 安装式卫星轴（2u / 7u）已通过 P1.2 当前整板零刚体干涉核验，见[全装配验证](jlc/qa/assembly/README.md)与[模型选型及 Dalco 对比](jlc/qa/assembly/MODEL_AUDIT.md)；仍需以实际轴体、卫星轴和板材试切确认公差与手感。当前上盖开窗 287.25，试制前请核对文件版本。
+![F1-60 722 P1.2 装配渲染预览](jlc/out/preview.png)
 
-![打印版，按校核用的 59 颗实际 STEP 键帽渲染](jlc/out/preview.png)
+## 规格速览
 
-## 金属版 R2.1 历史归档
+| 项目 | 参数 |
+| --- | --- |
+| 当前版本 | **P1.2**（机械装配 `assembly.step` SHA-256 前八位：`f124b4b9`） |
+| 配列与卫星轴 | `60% WKL ANSI`（59 键），PCB 安装式卫星轴，`7u` 柱距 **`114.30 mm`**、`2u` 柱距 **`23.876 mm`** |
+| 外形尺寸 | 宽 `295.05 mm` × 深 `125.60 mm`，打字倾角 **`9°`**，前高 `17 mm`（不含脚垫），上盖开窗 `287.25 mm` |
+| 主板 / 子板 | `waffling60-DB`（焊接版，406 实体校核） + `ai03 Unified Daughterboard C3` |
+| 加工工艺 | 嘉立创 **`MJF PA12`** 3D 打印外壳 + **`1.50 mm`** 激光切割定位板（MX 孔 `14.00×14.00 R0.30`，卫星轴槽 `7.00×17.20 R0.50`） |
+| 当前状态 | 数字验证全通过 · **待实物首件试装** |
 
-[工程图 PDF](rev2/out/F1-60_R2_A3.pdf) · [Fusion 归档](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配 STEP](rev2/out/assembly.step) · [爆炸图](rev2/out/exploded.png)
+> **切勿混用旧版**：历史 `R2.1` / `P1.1` 使用了 `133.35 mm` 空格孔位，与本版 `114.30 mm` 7u 键帽不兼容。
 
-按 [GEONWORKS 的 EC 设计直播](https://www.youtube.com/watch?v=9K9gfXPvzw8&t=3879s) 与后续原型还原外形，内胆采用 MX、7u WKL 和 waffling60-DB。图中键帽和轴体用于展示。**尚未实体试装**，建议先看 [备料、试切与复建说明](rev2/README.md) 和 [1∶1 小样](rev2/out/coupons/)。
+---
 
-![银色外壳、青绿键帽与后壁和底面的三视角预览](rev2/out/preview.png)
+## P1.2 四步实操指南
 
-壳宽 295.05 mm，斜面深 120 mm，倾角 9°，前缘理论金属高度 17 mm。[尺寸来源](rev2/video_notes.md) 区分了原视频标注、按比例估计及本版选值。机械装配含 19 个组件。需要查看电路板位置时，另下载 [含两块板的校核模型](rev2/out/fit_reference.zip)。
+### 第 1 步：先下局部小样（[`production/01_trial_first/`](production/01_trial_first/)）
 
-本版通过数字校核，包括 75 个 PCB 孔位、68 条 DXF 闭环、7 个全尺寸封闭 STL，以及包含螺钉、焊脚、键帽和线束样规的 1,377 次布尔求交。退格卫星轴下方按 Ø4.5 × 2.0 mm 校核，与 C3 组件最小静态间隙为 0.659 mm。实际公差、行程和线材仍需试装。
+先用低成本右端小样 + 三片试切板验证公差，**不要**一上来打印整机。
 
-## 版本与来源
+1. **嘉立创 3D 打印（`MJF PA12`，各 1 件）**：上传 [`JLC_3DP_trial_MJF_PA12.zip`](production/01_trial_first/upload_zips/JLC_3DP_trial_MJF_PA12.zip)（仅含 3 个 `.stl`），并附 [`TEST_TOP_inserts_A4.pdf`](production/01_trial_first/02_JLC_3DP_insert_drawing/TEST_TOP_inserts_A4.pdf) 给跟单客服——只在上盖 **2 处** Ø3.60×5 盲孔代装嘉立创型号 4（`M3×4×3`）铜螺母；底壳 4 个 Ø1.60 子板预孔**不要**装螺母。
+2. **嘉立创激光切板（`1.50 mm`，1∶1 毫米，各 1 片）**：上传 [`JLC_plate_trial_1p50_DXF.zip`](production/01_trial_first/upload_zips/JLC_plate_trial_1p50_DXF.zip)（退格、7u 空格、以及 **A `R0.30` 激光 / B `R0.50` Dalco CNC / C `R0.50+狗骨` CNC** 三孔对比试片）。
+3. **可直接复制的跟单备注**：见 [`production/README.md`](production/README.md)。
 
-新版文件集中在 [rev2](rev2/)。仓库根目录的 src、out 和 docs 是旧版资料，不能与 R2.1 零件混装。个人复刻与 GEONWORKS 无关联。PCB 几何来自仓库已有 [4pplet/waffling60](https://github.com/4pplet/waffling60) 与 [UDB C3](ref/udb_c3.step)，第三方文件保留各自许可。
+### 第 2 步：实物试装核验（[`jlc/TRIAL.md`](jlc/TRIAL.md)）
+
+逐项确认以下 5 点，任一项卡滞或干涉即暂停并排查：
+
+1. **热熔螺母**：2 颗 `M3×4×3` 齐平、无裂纹、不松转、不堵牙。
+2. **锁壳螺钉**：前 `M3×8`、后 `M3×16` 平底低头（头径 ≈Ø6，高 ≤2.4）均可手动起牙，不顶孔底或脚垫。
+3. **C3 子板与 USB**：4 孔对位 `14×12.50 mm`，预孔验证攻牙后用 `M2×4` 与 **≤Ø4 mm 细杆**安装；外模 ≤`14×5.5 mm R2.2` 的 USB 线正反都能插到底。
+4. **A/B/C 三孔试片**：目标轴在目标板材和表面处理下轴肩平贴、卡扣回弹、无松晃（走激光优先用 A，走 CNC 对比 B 与 C）。
+5. **大键与卫星轴**：实测 `7u` 柱距 `114.30 mm`、槽宽 `7.00 mm` 顺滑不卡；退格键下方卫星轴紧固件含垫片建议 **≤Ø4.5×1.80 mm**（按压两端不碰 C3/JST）。
+
+### 第 3 步：下整机首件（[`production/02_full_P1.2/`](production/02_full_P1.2/)）
+
+局部小样全部通过后再投整套：
+
+1. **嘉立创 3D 打印（`MJF PA12`，各 1 件）**：上传 [`JLC_3DP_full_P1.2_MJF_PA12.zip`](production/02_full_P1.2/upload_zips/JLC_3DP_full_P1.2_MJF_PA12.zip)（仅含 3 个 `.step`，**勿再传 STL 避免重复下单**），并附 [`P1_TOP_inserts.pdf`](production/02_full_P1.2/02_JLC_3DP_insert_drawing/P1_TOP_inserts.pdf) 代装 **6 颗** `M3×4×3` 铜螺母。
+2. **嘉立创激光切板（`1.50 mm`，1∶1，1 片）**：上传 [`JLC_plate_full_P1.2_1p50_DXF.zip`](production/02_full_P1.2/upload_zips/JLC_plate_full_P1.2_1p50_DXF.zip)（`P1_MX_WKL_1p50.dxf`）。
+3. **切勿下单**：不要上传 `04_reference_DO_NOT_ORDER/` 或任何 `assembly.step` / `F3D`。
+
+### 第 4 步：备料与装机顺序
+
+| 物料 | 数量 / 规格 |
+| --- | --- |
+| PCB 与子板 | `waffling60-DB` 焊接版 ×1 + `ai03 UDB C3` ×1 + JST 连接线 ×1 |
+| 铜螺母 | 嘉立创型号 4：`M3×4×3` ×6（小样 ×2；**勿换** `M3×4×5`） |
+| 锁壳螺钉 | 前 `M3×8` ×3、后 `M3×16` ×3（平底低头 ≈Ø6，高 ≤2.4） |
+| 子板螺钉 | `M2×4` ×4（头径 ≤Ø3.6，高 ≤1.5） |
+| 缓冲压条 | 宽 `1.50 mm`，`111 mm` ×6 + `92 mm` ×2（压后目标 `0.80 mm`） |
+| 脚垫与背胶 | 脚垫 `12×10×1.55 mm` 含胶 ×6；后横条背胶目标厚 `0.20 mm` |
+
+**装机顺序**：
+1. 清粉去毛刺，检查热熔螺母齐平、窗口干净、C3 孔位与 USB 插拔。
+2. 装入 UDB C3 并插好 JST 线，排好余线位置。
+3. PCB 安装卫星轴（确认退格低头紧固件与 `7u` ±57.15 mm）→ 试扣轴体确认贴板 → 干装检查触发后再焊接。
+4. 贴好 8 条缓冲压条、确认内胆居中且不夹线 → 全部螺钉先手起牙再交叉轻锁 → 逐键测试 59 键回弹 → 最后粘后横条与 6 颗脚垫。
+
+---
+
+## 数字验证汇总
+
+| 验证项 | 结果摘要 | 详细报告 |
+| --- | --- | --- |
+| 全装配 9 项 + 故障注入 | 18 结构件 + 406 实体主板 + 9 实体 C3 + JST + 59 键帽 + 59 轴（`koktoh` / `kiswitch`，**0 刚体干涉**）+ 4 套 PCB-mount 卫星轴（`3×2u+1×7u`，0 硬干涉），4 项负对照全按预期触发 | [README](jlc/qa/assembly/README.md) · [模型选型](jlc/qa/assembly/MODEL_AUDIT.md) |
+| 59 颗实模键帽行程 | 0 / 2 / 4 mm 行程最小对框间隙 `0.974 mm`，连续包络保守下界 `0.907 mm` | [keycaps/README.md](jlc/qa/keycaps/README.md) |
+| 轴孔、装入路径与四角 | 311 孔位 + 295 轴脚零穿板；两板法向可落入；287.25 窗宽四角偏心全通过 | [path/README.md](jlc/qa/path/README.md) |
+| 装配公差与 DFM | 735 次求交 **0 碰撞**；后壁最薄 `2.05 mm`；底壳厚区 Ø14.25 球 | [fit/README.md](jlc/qa/fit/README.md) · [dfm/README.md](jlc/qa/dfm/README.md) |
+
+---
+
+## 仓库目录导览
+
+| 目录 | 说明 |
+| --- | --- |
+| [`production/`](production/) | 嘉立创一键下单包（`01_trial_first/`、`02_full_P1.2/`、上传 zip、SHA-256 校验） |
+| [`jlc/`](jlc/) | P1.2 生成脚本、输出件、工程图与全部数字 QA（总览见 [`jlc/README.md`](jlc/README.md)） |
+| [`rev2/`](rev2/) | 金属版 R2.1 历史归档（**不可**与 P1.2 定位板混装） |
+| [`ref/`](ref/) | 第三方参考资料：`dalco/`、`geon/`、`pro60_v5/`、`waffling60/`、`udb_c3.step`（索引见 [`ref/README.md`](ref/README.md)） |
+| `tools/` | Fusion 360 MCP 辅助工具 |
+| `src/` / `out/` / `docs/` | 早期 v1 历史草稿，仅供参考 |
+
+## 复跑校验命令
+
+在仓库根目录执行（请勿加 `-O`）：
+
+~~~powershell
+work/cad/Scripts/python.exe jlc/sync_production.py   # 同步并校验 production/
+work/cad/Scripts/python.exe jlc/check.py             # 735 次 B-rep 干涉检查
+work/cad/Scripts/python.exe jlc/package_review.py    # 全部记录与 SHA-256 门禁
+work/cad/Scripts/python.exe -u jlc/qa/assembly/verify.py  # 完整 9 项全装配复算（约 21 分钟）
+~~~
 
 <details>
-<summary>展开历史版本说明，仅供参考</summary>
+<summary>历史归档与许可说明</summary>
 
-## 旧版 F1-60 722 Clone
-
-以 [Geonworks F1-8X 722](https://geon.works/products/launcher60-keyboard-case) /
-[Launcher 60](https://geon.works/products/launcher60-keyboard-case) 的外形为目标，
-配列改成 **60% WKL ANSI** 的 3D 打印键盘外壳复刻。
-
-对照视频：[F1-60 722 HHKB FINAL PROTOTYPE](https://www.youtube.com/watch?v=NqCcKtChTF0)
-（视频是 HHKB；本仓库画 WKL）。
-
-- **外壳**：底壳 + 上盖，7.22° 楔形，R3 圆角。不做 Geon 铭牌
-- **定位板**：WKL ANSI，1.5 mm，左右桨式托台（前后留空）
-- **PCB**：waffling60-DB / 任意 GH60 + ai03 Unified Daughterboard C
-- **螺钉**：4 × M3 热熔螺母（嘉立创 `M3*4*3`），前唇 2 + 后沿 2，不进侧壁
-- **横条**：后沿摩擦条，无 logo
-
-尺寸推导、分型、热熔取舍都在 [docs/DESIGN.md](docs/DESIGN.md)。
-打印与装配在 [docs/PRODUCTION.md](docs/PRODUCTION.md)。
-
-当前外形 **299.20 × 129.20 mm**（宽对齐 F2-60；深比 F2-60 的 117 加长，
-好把 14×14 热熔垫完全让开定位板）。侧壁 3 mm，前后壁 16 mm。
-
-## 目录
-
-| 路径 | 说明 |
-| --- | --- |
-| `src/f1_60_722.py` | 布局与参数 |
-| `src/build_top.py` / `build_bottom.py` / `build_plate.py` / `build_bar.py` | Fusion 建模脚本 |
-| `src/fusion_lib.py` | XY / YZ 草图、楔形切 |
-| `tools/cloud.py` | 把脚本送进本机 Fusion MCP |
-| `production/` | 嘉立创一键下单包（`01_trial_first/` 首单小样、`02_full_P1.2/` 整机首件、上传 zip、SHA256 校验） |
-| `ref/` | 第三方参考资料索引（详见 [ref/README.md](ref/README.md)）：`dalco/`、`geon/`、`pro60_v5/`、`waffling60/`、`udb_c3.step` |
-| `out/` | 导出的 STEP / STL |
-
-## 许可与出处
-
-- 脚本与本仓库原创内容：CC BY-NC-SA 4.0
-- `ref/dalco/` 来自 Hand Engineering 959 Mini，**CC BY-NC-SA 4.0**
-- `ref/waffling60/` 来自 [4pplet/waffling60](https://github.com/4pplet/waffling60)
-- 本复刻与 Geonworks 无关，仅供个人自用。
+- **金属版 R2.1**：[README](rev2/README.md) · [A3 工程图](rev2/out/F1-60_R2_A3.pdf) · [Fusion](rev2/out/F1-60_MX_WKL_R2.f3d) · [机械装配](rev2/out/assembly.step)。使用旧 `133.35 mm` 空格孔位，勿与 P1.2 混装。
+- **早期 v1 草稿**：[docs/DESIGN.md](docs/DESIGN.md) · [docs/PRODUCTION.md](docs/PRODUCTION.md)。
+- **许可与声明**：本仓库原创脚本与文档为 `CC BY-NC-SA 4.0`；个人复刻与 GEONWORKS 无关。第三方参考资料保留各自许可（`ref/dalco/` `CC BY-NC-SA 4.0`、`ref/waffling60/` `CERN-OHL-P v2`、`koktoh/keyswitch_model` `CC BY-NC-SA 4.0` 仅限非商业本地校核、`kiswitch` `MIT / CC-BY-SA-4.0`、Castelo 键帽 `MIT`）。
 
 </details>
