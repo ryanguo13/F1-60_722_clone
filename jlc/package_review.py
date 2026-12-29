@@ -64,6 +64,20 @@ def check():
     with zipfile.ZipFile(QA/'keycaps/P1_2_with_caps.zip') as caps:
         assert caps.testzip() is None and 'P1_2_with_caps.step' in caps.namelist()
         assert caps.read('LICENSE-Castelo.txt')==(QA/'keycaps/LICENSE-Castelo.txt').read_bytes()
+    prod=BASE.parent/'production'
+    sums=prod/'SHA256SUMS.txt'
+    assert sums.is_file(),'Missing production/SHA256SUMS.txt; run jlc/sync_production.py'
+    lines=[line.strip() for line in sums.read_text(encoding='utf-8').splitlines() if line.strip()]
+    assert lines,'Empty production/SHA256SUMS.txt'
+    listed=set()
+    for line in lines:
+        expected,rel=line.split('  ',1)
+        target=prod/rel
+        assert target.is_file(),f'Missing production file: {rel}'
+        assert digest(target)==expected,f'SHA mismatch in production/: {rel}'
+        listed.add(rel)
+    actual={p.relative_to(prod).as_posix() for p in prod.rglob('*') if p.is_file() and p.name!='SHA256SUMS.txt'}
+    assert listed==actual,f'Unlisted/missing files in production/: {listed ^ actual}'
     print('CAD and test record checks passed. Physical trial pending.')
 
 def pack(name,files):

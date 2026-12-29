@@ -27,7 +27,7 @@ def udb_reference(x, y, z):
 
 
 def check():
-    for file in ('F1-8X_722_RENDER.stp', 'F2-60_RENDER.stp'):
+    for file in ('geon/F1-8X_722_RENDER.stp', 'geon/F2-60_RENDER.stp'):
         top = max(solids(file), key=lambda s:s.BoundingBox().xlen)
         faces = [f for f in top.Faces() if f.geomType() == 'PLANE'
                  and .95 < f.normalAt().z < .999]

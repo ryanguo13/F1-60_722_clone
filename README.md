@@ -1,6 +1,6 @@
 # F1-60 722 · MX WKL
 
-**嘉立创打印试装版 P1.2**　[打印拆件](jlc/out/01_print/) · [专用定位板](jlc/out/02_plate/) · [局部试件](jlc/out/04_trial/) · [Fusion](jlc/out/F1-60_JLC_P1.f3d)
+**嘉立创打印试装版 P1.2**　[一键下单包 production/](production/) · [打印拆件](jlc/out/01_print/) · [专用定位板](jlc/out/02_plate/) · [局部试件](jlc/out/04_trial/) · [Fusion](jlc/out/F1-60_JLC_P1.f3d)
 
 **请停用旧版 7u 定位板和空格试片。** R2.1 和 P1.1 使用了主板上另一组 133.35 mm 孔，与本次核验的 114.30 mm 柱距 7u 键帽不兼容。P1.2 已修正打印版。金属版原文件保留，不能直接换用打印版定位板。请先试切，勿混用两版图纸与五金。
 
@@ -58,9 +58,8 @@
 | `src/build_top.py` / `build_bottom.py` / `build_plate.py` / `build_bar.py` | Fusion 建模脚本 |
 | `src/fusion_lib.py` | XY / YZ 草图、楔形切 |
 | `tools/cloud.py` | 把脚本送进本机 Fusion MCP |
-| `ref/dalco/` | 959 Mini 工程（CC BY-NC-SA 4.0），外形参考 |
-| `ref/waffling60/` | waffling60 DB STEP（CERN-OHL-P v2），PCB 间隙验证 |
-| `ref/F2-60_RENDER.stp` / `ref/F1-8X_722_RENDER.stp` | 同系列渲染 STEP |
+| `production/` | 嘉立创一键下单包（`01_trial_first/` 首单小样、`02_full_P1.2/` 整机首件、上传 zip、SHA256 校验） |
+| `ref/` | 第三方参考资料索引（详见 [ref/README.md](ref/README.md)）：`dalco/`、`geon/`、`pro60_v5/`、`waffling60/`、`udb_c3.step` |
 | `out/` | 导出的 STEP / STL |
 
 ## 许可与出处

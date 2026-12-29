@@ -2,7 +2,7 @@
 
 **建议仅进入局部试制。** 先用[首轮试制单与验收记录](TRIAL.md)做右端上盖、底壳、饰条小样，再切退格、7u 空格和三孔轴体检具。确认实物轴扣、卫星轴、插头、热熔件与压条，再做一套全长首件。无厂商审单、实物试装或耐久数据。
 
-[59 键 STEP 压缩包](qa/keycaps/P1_2_with_caps.zip) · [装配 A3 三页](out/03_drawings/P1_assembly_A3.pdf) · [机械装配 STEP](out/assembly.step) · [Fusion 归档](out/F1-60_JLC_P1.f3d) · [结构爆炸图](out/exploded.png)
+[嘉立创一键下单包](../production/) · [59 键 STEP 压缩包](qa/keycaps/P1_2_with_caps.zip) · [装配 A3 三页](out/03_drawings/P1_assembly_A3.pdf) · [机械装配 STEP](out/assembly.step) · [Fusion 归档](out/F1-60_JLC_P1.f3d) · [结构爆炸图](out/exploded.png)
 
 ![实际键帽 STEP 的装配渲染，表面颜色为示意](out/preview.png)
 
